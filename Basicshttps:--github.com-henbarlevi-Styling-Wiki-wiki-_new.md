@@ -1,4 +1,3 @@
-# ===============================
 # Css Basics  <a name="cssbasics"></a>☘️ 
 > - [selectors](#css.a.a)
 > - [Interval Observable](#css.a.b)
@@ -14,7 +13,7 @@
 
 
 
-## Selectors  <a name="Rxjs.a"></a>:
+## Selectors  <a name="css.a.a"></a>:
 #### <b>Universal Selector</b>
 style on all the elements
 ```css
