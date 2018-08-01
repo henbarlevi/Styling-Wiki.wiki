@@ -66,3 +66,60 @@ when using selectors:
 3. class/pesudo-class/attribute 
 4. id
 5. inline styles (`<h1 style="color:red">`)
+
+## Inheritance <a name="css.a.b"></a>:
+* elements inherite css rules from their parents, for exmaple
+```html
+<body>
+<main>
+<p>some text <p>
+</main>
+</body>
+```
+```css
+main{
+color:green;
+}
+body{
+font-size:30px;
+color:red;
+}
+
+
+```
+#### in the example above the `<p>` will be with **30px ** because it inherit it from the **body** tag
+#### but it will be with **green ** color because the `<main>` tag is closer to the `<p>` in the hierarchy 
+
+## Combinators <a name="css.a.c"></a>:
+#### NOTE - combinators may cause a little lower performance - use them wisely 
+```css
+/* Adjacent Sibling */
+/*apply to p tags that come after h2 and share the same parent*/
+h2 + p{
+    color:green;
+}
+/*apply to p tags that come after h3 that comes after h2 and share the same parent*/
+h2 + h3 + p{
+    color:red;
+}
+
+/* <!--General Sibling--> */
+/*apply to all p that has h2 before them event if not directly and share the same parent*/
+
+h2 ~ p {
+    color :green;
+}
+
+/* CHILD */
+/* apply to all p tags that are direct child of div */
+div > p{
+    color:green;
+}
+
+/* Descendant */
+/* apply to all p tags that are child of a div (event if not direct child)*/
+
+div p {
+    color: green;
+}
+```
