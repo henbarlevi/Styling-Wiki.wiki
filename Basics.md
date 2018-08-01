@@ -58,3 +58,11 @@ equal style for chosen elements with the same Attribute
     color:red
 }
 ```
+when using selectors:
+* use the dconvetiontion (for x: 👍 "my-class" insteadofss")
+### selectors Priority from low to high:
+1. universial (*)
+2. tag /pesudo-elements (`<h1>`)
+3. class/pesudo-class/attribute 
+4. id
+5. inline styles (`<h1 style="color:red">`)
