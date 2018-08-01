@@ -59,7 +59,7 @@ equal style for chosen elements with the same Attribute
 }
 ```
 when using selectors:
-* use the dconvetiontion (for x: 👍 "my-class" insteadofss")
+* use the dash convention (for x: 👍 "my-class" 👎  insteadofss")
 ### selectors Priority from low to high:
 1. universial (*)
 2. tag /pesudo-elements (`<h1>`)
@@ -123,3 +123,6 @@ div p {
     color: green;
 }
 ```
+## Box Model <a name="css.a.d"></a>:
+simply means that All HTML elements can be considered as boxes (with margin padding border in content)
+full description here : [Box Model](All HTML elements can be considered as boxes)
