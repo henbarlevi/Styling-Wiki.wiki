@@ -125,6 +125,10 @@ div p {
 ```
 ## Box Model <a name="css.a.d"></a>:
 simply means that All HTML elements can be considered as boxes (with margin padding border in content)
-full description here : [Box Model](All HTML elements can be considered as boxes)
+full description here : [Box Model](https://www.w3schools.com/css/css_boxmodel.asp)
 #### collapsing Margin
 - when there are 2 elements next to each other and each one of them has margin - they will share only the margin of the biggest between them (element 1 has margin of 20px , element 2 has margin 30px , the margin that is shared between them will be 30px) 
+#### default styling
+each browser has has its own default styling to certain elements - for exmaple - by default the ```<body>``` tag has a default **margin** 
+#### box-sizing
+
