@@ -153,3 +153,11 @@ border : 2px dashed orange;
             ```
             in order to include also the padding&border  (but not the margin) into the calculation
             (using [*] and not [body] becuase body reset that behaviour becuase of the browser default styling behavior)
+#### [Display](https://www.w3schools.com/cssref/pr_class_display.asp)
+in html we have inline and block elements (for ex by default div =Block  , <a> =inline)
+Display Values:
+- Block  - take the full available width
+- Inline - take only the width the content needs
+- Inline elements cannot get padding and margin etc.
+- None - removed from the document flow (but still exist in the DOM)
+- inline-block - mix the behaviour , take only the needed width but still can get padding and margin etc.
