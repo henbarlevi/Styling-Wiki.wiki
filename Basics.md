@@ -144,12 +144,12 @@ border : 2px dashed orange;
 * height - when setting 100% - it will be 100% available height given by the parent (not necessarily 100% of the page)
 #### box-sizing
 * box-sizing - by default all element's width and height calculated by "box-sizing : content-box"
-            which means width&height value do not include the **border+padding+margin** only.
+            which means width&height value do not include the **border+padding+margin**.
             we can set the following:
             ```css
             *{
                 box-sizing : border box
             }
             ```
-            in order to include also the padding&border into the calculation
-            (using [*] and not [body] becuase body reset that behaviour becuase of the browser default styling behaviour)
+            in order to include also the padding&border  (but not the margin) into the calculation
+            (using [*] and not [body] becuase body reset that behaviour becuase of the browser default styling behavior)
