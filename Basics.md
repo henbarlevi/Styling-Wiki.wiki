@@ -2,7 +2,8 @@
 > - [selectors](#css.a.a)
 > - [Inheritance](#css.a.b)
 > - [Combinators](#css.a.c)
-> - [Display](#css.a.d)
+> - [Box Model](#css.a.d)
+> - [Display](#css.a.e)
 > - [Builtin Operators Part 2](#Rxjs.e)
 > - [Subjects](#Rxjs.f)
 > - [Hot Vs Cold](#Rxjs.g)
@@ -157,7 +158,7 @@ border : 2px dashed orange;
             ```
             in order to include also the padding&border  (but not the margin) into the calculation
             (using [*] and not [body] becuase body reset that behaviour becuase of the browser default styling behavior)
-#### [Display](https://www.w3schools.com/cssref/pr_class_display.asp)
+#### [Display](https://www.w3schools.com/cssref/pr_class_display.asp) <a name="css.a.e"></a>:
 in html we have inline and block elements (for ex by default div =Block  , <a> =inline)
 Display Values:
 - Block  - take the full available width
