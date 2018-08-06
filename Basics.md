@@ -2,7 +2,7 @@
 > - [selectors](#css.a.a)
 > - [Inheritance](#css.a.b)
 > - [Combinators](#css.a.c)
-> - [Builtin Operators](#Rxjs.d)
+> - [Display](#css.a.d)
 > - [Builtin Operators Part 2](#Rxjs.e)
 > - [Subjects](#Rxjs.f)
 > - [Hot Vs Cold](#Rxjs.g)
