@@ -160,5 +160,5 @@ Display Values:
 - Inline - take only the width the content needs
 - Inline elements cannot get padding and margin etc.
 - None - removed from the document flow (but still exist in the DOM)
-* NOTE - ** If you only want to hide an element but you want to keep its place (i.e. other elements don't fill the empty spot), you can use visibility: hidden;**
+* NOTE - **If you only want to hide an element but you want to keep its place (i.e. other elements don't fill the empty spot), you can use visibility: hidden;**
 - inline-block - mix the behaviour , take only the needed width but still can get padding and margin etc.
