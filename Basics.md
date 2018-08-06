@@ -63,8 +63,8 @@ when using selectors:
 * use the dash convention (for x: 👍 "my-class" 👎  insteadofss")
 ### selectors Priority from low to high:
 1. universial (*)
-2. tag /pesudo-elements (`<h1>`)
-3. class/pesudo-class/attribute 
+2. tag /pseudo-elements (`<h1>`)
+3. class/[pseudo-class](#css.pseudpclasses)/attribute 
 4. id
 5. inline styles (`<h1 style="color:red">`)
 - otherwise if no selector specified the are lowerest priority rules which are (low to high):
@@ -174,5 +174,5 @@ visibility: hidden;
 ```
 #### NOTE! - be aware that there is extra empty character width effect that when there are spaces between elements which can cause sometimes unexpected behavior (please see video 38 in the complete css guid course / or the exmaple 9.diplay.html in this repo)
 
-#### pseudo classes
-- :hover
+#### pseudo classes <a name="css.pseudpclasses"></a>
+- **:hover** 
