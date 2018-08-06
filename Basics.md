@@ -71,7 +71,7 @@ when using selectors:
 * **-1. inhertitance**
 * **0. browser default style**
 ## Inheritance <a name="css.a.b"></a>:
-* elements inherite css rules from their parents, for exmaple
+* elements inherite css rules from their parents (there are exceptions though), for exmaple
 * **BUT inheritance is has below priority than the browser default style**
 ```html
 <body>
