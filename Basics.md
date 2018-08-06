@@ -1,7 +1,7 @@
 # Css Basics  <a name="cssbasics"></a>☘️ 
 > - [selectors](#css.a.a)
-> - [Interval Observable](#css.a.b)
-> - [Your Own Operator](#Rxjs.c)
+> - [Inheritance](#css.a.b)
+> - [Combinators](#css.a.c)
 > - [Builtin Operators](#Rxjs.d)
 > - [Builtin Operators Part 2](#Rxjs.e)
 > - [Subjects](#Rxjs.f)
