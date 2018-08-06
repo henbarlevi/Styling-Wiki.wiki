@@ -66,8 +66,7 @@ when using selectors:
 3. class/pesudo-class/attribute 
 4. id
 5. inline styles (`<h1 style="color:red">`)
-- otherwise if no selector specified the are lowerest priority rules which are (low to high):<br>
--1. inhertitance
+- otherwise if no selector specified the are lowerest priority rules which are (low to high):<br>-1. inhertitance
 0. browser default style
 ## Inheritance <a name="css.a.b"></a>:
 * elements inherite css rules from their parents, for exmaple
