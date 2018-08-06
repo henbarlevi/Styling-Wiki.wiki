@@ -167,3 +167,4 @@ Display Values:
 ```css
 visibility: hidden; 
 ```
+#### NOTE! - be aware that there is extra empty character width effect that when there are spaces between elements which can cause sometimes unexpected behavior (please see video 38 in the complete css guid course / or the exmaple 9.diplay.html in this repo)
