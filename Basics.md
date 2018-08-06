@@ -174,5 +174,9 @@ visibility: hidden;
 ```
 #### NOTE! - be aware that there is extra empty character width effect that when there are spaces between elements which can cause sometimes unexpected behavior (please see video 38 in the complete css guid course / or the exmaple 9.diplay.html in this repo)
 
-#### pseudo classes <a name="css.pseudpclasses"></a>
-- **:hover** 
+#### pseudo classes and elements <a name="css.pseudpclasses"></a>
+- pseudo class - let us define the style of special state of an element
+- **:hover** - pseudo class
+``` .a:hover { color:red } // anchor tag will be red when hovering with mouse```
+- **:active** 
+- pseudo element- let us define the style of a specific part of an element
