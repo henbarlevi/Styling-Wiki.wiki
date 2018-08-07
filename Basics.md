@@ -163,7 +163,7 @@ in html we have inline and block elements (for ex by default div =Block  , <a> =
 Display Values:
 - Block  - take the full available width
 - Inline - take only the width the content needs
-- Inline elements cannot get padding and margin etc.
+- [Inline elements cannot get padding and margin etc.](https://www.udemy.com/css-the-complete-guide-incl-flexbox-grid-sass/learn/v4/t/lecture/9464830?start=0)
 - None - removed from the document flow (but still exist in the DOM)
 - inline-block - mix the behaviour , take only the needed width but still can get padding and margin etc.
 ###### Visibility : hidden
