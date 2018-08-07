@@ -60,7 +60,7 @@ equal style for chosen elements with the same Attribute
 }
 ```
 when using selectors:
-* use the dash convention (for x: 👍 "my-class" 👎  insteadofss")
+* use the dash convention (for x: 👍 "my-class"  instead of 👎 "myClass")
 ### selectors Priority from low to high:
 1. universial (*)
 2. tag /pseudo-elements (`<h1>`)
