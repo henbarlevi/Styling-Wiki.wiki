@@ -183,3 +183,23 @@ visibility: hidden;
 - **::first-letter -pseudo element
 - **::first-line -pseudo element
 ``` p::first-letter { color:red }```
+###### [::before and ::after](https://www.w3schools.com/cssref/sel_before.asp) - allows you to insert content onto a page from CSS (without it needing to be in the HTML). While the end result is not actually in the DOM, it appears on the page as if it is, and would essentially be like this:
+```html
+<body>
+<p> paragraph text </p>
+</body>
+```
+```css
+p::after {
+  content: "before paragraph text ";
+  background-color: yellow;
+  color: red;
+  font-weight: bold;
+}
+p::after {
+  content: "after paragraph text";
+  background-color: yellow;
+  color: red;
+  font-weight: bold;
+}
+```
