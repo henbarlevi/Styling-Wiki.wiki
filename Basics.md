@@ -229,6 +229,22 @@ a.my-class {
 .
 <section id="food"></section>
 ```
+##### Important!
+- ```important!``` letting you to enforce css rules and give them the highest priority.
+-try to avoid ```Important!``` because it mess the code.
+- example:
+```html
+<div id="my-div">bla</div>
+```
+```css
+div{
+background-color:red !important;
+}
+#my-div{
+background-color:black;
+}
+//without the important the background-color should be black
+```
 
 
 
