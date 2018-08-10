@@ -4,8 +4,8 @@
 > - [Combinators](#css.a.c)
 > - [Box Model](#css.a.d)
 > - [Display](#css.a.e)
-> - [Builtin Operators Part 2](#Rxjs.e)
-> - [Subjects](#Rxjs.f)
+> - [Pseudo Classes/Elements](#pseudpclasses)
+> - [More Css Concepts](#css.a.f)
 > - [Hot Vs Cold](#Rxjs.g)
 > - [Combine Observables](#Rxjs.h)
 > - [Error Handling](#Rxjs.i)
@@ -203,3 +203,32 @@ p::after {
   font-weight: bold;
 }
 ```
+## More Concepts <a name="css.a.f"></a>
+- Combine Selectors
+- Navigate Inside Page With Id
+- Importants
+
+##### Combine Selectors
+we can use combination of selectors , for exmaple:
+```css
+//apply to all <div> <p> <h1> tags and my-class elements the following rules
+div,p,h1,.my-class{
+color:red;//(intead of applying it seperatly for each one) 
+}
+//apply to <a> elements that has the 'my-class' class the following rules
+a.my-class {
+}
+
+```
+##### Navigate with Id
+- you can navigate inside a page using Id selector, for example:
+```html
+<a href="#food">Navigate to food</a> <!-- will navigate to food section -->
+.
+.
+.
+<section id="food"></section>
+```
+
+
+
