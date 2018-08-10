@@ -218,7 +218,9 @@ color:red;//(intead of applying it seperatly for each one)
 //apply to <a> elements that has the 'my-class' class the following rules
 a.my-class {
 }
-
+//apply to elements with the 'my-class' and has a parent (no matter what level) that this <a>
+a .my-class {
+}
 ```
 ##### Navigate with Id
 - you can navigate inside a page using Id selector, for example:
