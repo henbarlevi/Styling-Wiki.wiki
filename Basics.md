@@ -218,6 +218,7 @@ color:red;//(intead of applying it seperatly for each one)
 //apply to <a> elements that has the 'my-class' class the following rules
 a.my-class {
 }
+// notice that Descendant Combinator is different:
 //apply to elements with the 'my-class' and has a parent (no matter what level) that this <a>
 a .my-class {
 }
