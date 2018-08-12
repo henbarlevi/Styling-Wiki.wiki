@@ -248,12 +248,14 @@ background-color:black;
 }
 //without the important the background-color should be black
 ```
-## [Position](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.g"></a> 
+## [Position](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.g"></a>  [⬆️](#cssbasics)
 - The position property specifies the type of positioning method used for an element.
 ### possible position values:
 > ### **static** 
-HTML elements are positioned static by default. <br> Static positioned elements are not affected by the top, bottom, left, and right properties. <br> An element with position: static; is not positioned in any special way; it is always positioned according to the normal flow of the page
+HTML elements are positioned static by default. <br> Static positioned elements are not affected by the top, bottom, left, and right properties. <br> **An element with position: static; is not positioned in any special way; it is always positioned according to the normal flow of the page**
 - fixed
+An element with position: fixed; is **positioned relative to the viewport**, which means it always stays in the same place even if the page is scrolled. The top, right, bottom, and left properties are used to position the element.
+A fixed element does not leave a gap in the page where it would normally have been located.
 - relative
 
 - absolute
