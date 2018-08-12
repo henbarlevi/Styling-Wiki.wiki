@@ -248,6 +248,11 @@ background-color:black;
 }
 //without the important the background-color should be black
 ```
-
-
-
+## Position <a name="css.a.g"></a>
+- The position property specifies the type of positioning method used for an element.
+#### possible position values:
+- static - HTML elements are positioned static by default. <br> Static positioned elements are not affected by the top, bottom, left, and right properties. <br> An element with position: static; is not positioned in any special way; it is always positioned according to the normal flow of the page:
+- relative
+- fixed
+- absolute
+- sticky
