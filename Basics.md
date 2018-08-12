@@ -6,7 +6,7 @@
 > - [Display](#css.a.e)
 > - [Pseudo Classes/Elements](#pseudpclasses)
 > - [More Css Concepts](#css.a.f)
-> - [Hot Vs Cold](#Rxjs.g)
+> - [Position](#css.a.g)
 > - [Combine Observables](#Rxjs.h)
 > - [Error Handling](#Rxjs.i)
 > - [Migrate to V6.0+](#Rxjs.V6.0)
@@ -251,7 +251,7 @@ background-color:black;
 ## [Position](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.g"></a> 
 - The position property specifies the type of positioning method used for an element.
 ### possible position values:
-### - **static** 
+> ### **static** 
 HTML elements are positioned static by default. <br> Static positioned elements are not affected by the top, bottom, left, and right properties. <br> An element with position: static; is not positioned in any special way; it is always positioned according to the normal flow of the page
 - fixed
 - relative
