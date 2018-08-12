@@ -173,7 +173,7 @@ Display Values:
 visibility: hidden; 
 ```
 #### NOTE! - be aware that there is extra empty character width effect that when there are spaces between elements which can cause sometimes unexpected behavior (please see video 38 in the complete css guid course / or the exmaple 9.diplay.html in this repo)
-
+[⬆️](#cssbasics)
 #### pseudo classes and elements <a name="css.pseudpclasses"></a>
 - pseudo class (:) - let us define the style of special state of an element
 - **:hover** - pseudo class
@@ -203,6 +203,7 @@ p::after {
   font-weight: bold;
 }
 ```
+[⬆️](#cssbasics)
 ## More Concepts <a name="css.a.f"></a>
 - Combine Selectors
 - Navigate Inside Page With Id
@@ -248,7 +249,8 @@ background-color:black;
 }
 //without the important the background-color should be black
 ```
-## [Position](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.g"></a>  [⬆️](#cssbasics)
+[⬆️](#cssbasics)
+## [Position](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.g"></a>  
 - The position property specifies the type of positioning method used for an element.
 ### possible position values:
 > ### **static** 
@@ -260,3 +262,4 @@ A fixed element does not leave a gap in the page where it would normally have be
 
 - absolute
 - sticky
+[⬆️](#cssbasics)
