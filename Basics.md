@@ -128,7 +128,7 @@ div p {
     color: green;
 }
 ```
-## Box Model <a name="css.a.d"></a>:
+## Box Model <a name="css.a.d"></a>: [⬆️](#cssbasics)
 simply means that All HTML elements can be considered as boxes (with margin padding border in content)
 full description here : [Box Model](https://www.w3schools.com/css/css_boxmodel.asp)
 #### collapsing Margin
@@ -144,7 +144,7 @@ boarder-color :orange
 //is equivalent to this:
 border : 2px dashed orange;
 ```
-#### Height&Width
+#### Height&Width 
 * Width -block level elements are set to 100% Width by Default
 * height - when setting 100% - it will be 100% available height given by the parent (not necessarily 100% of the page)
 #### box-sizing
@@ -173,7 +173,7 @@ Display Values:
 visibility: hidden; 
 ```
 #### NOTE! - be aware that there is extra empty character width effect that when there are spaces between elements which can cause sometimes unexpected behavior (please see video 38 in the complete css guid course / or the exmaple 9.diplay.html in this repo)
-[⬆️](#cssbasics)
+
 #### pseudo classes and elements <a name="css.pseudpclasses"></a>
 - pseudo class (:) - let us define the style of special state of an element
 - **:hover** - pseudo class
@@ -203,8 +203,8 @@ p::after {
   font-weight: bold;
 }
 ```
-[⬆️](#cssbasics)
-## More Concepts <a name="css.a.f"></a>
+
+## More Concepts <a name="css.a.f"></a> [⬆️](#cssbasics)
 - Combine Selectors
 - Navigate Inside Page With Id
 - Importants
@@ -249,17 +249,19 @@ background-color:black;
 }
 //without the important the background-color should be black
 ```
-[⬆️](#cssbasics)
-## [Position](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.g"></a>  
+
+## [Position](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.g"></a> [⬆️](#cssbasics)  
 - The position property specifies the type of positioning method used for an element.
 ### possible position values:
 > ### **static** 
 HTML elements are positioned static by default. <br> Static positioned elements are not affected by the top, bottom, left, and right properties. <br> **An element with position: static; is not positioned in any special way; it is always positioned according to the normal flow of the page**
-- fixed
+> ### **fixed**
 An element with position: fixed; is **positioned relative to the viewport**, which means it always stays in the same place even if the page is scrolled. The top, right, bottom, and left properties are used to position the element.
 A fixed element does not leave a gap in the page where it would normally have been located.
-- relative
+> ### **relative**
+> ### **absolute**
+> ### **sticky**
 
-- absolute
-- sticky
-[⬆️](#cssbasics)
+## [z-index & Stacking Order](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.g"></a>
+- the default z-index value of elements is auto (=0)
+- **NOTE - in order to apply z-index on element - the element position should be different then static (default) <br> otherwise it will still be 0**
