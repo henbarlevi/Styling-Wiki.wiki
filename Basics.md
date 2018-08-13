@@ -256,10 +256,14 @@ background-color:black;
 > ### **static** 
 HTML elements are positioned static by default. <br> Static positioned elements are not affected by the top, bottom, left, and right properties. <br> **An element with position: static; is not positioned in any special way; it is always positioned according to the normal flow of the page**
 > ### **fixed**
-An element with position: fixed; is **positioned relative to the viewport**, which means it always stays in the same place even if the page is scrolled. The top, right, bottom, and left properties are used to position the element.
-A fixed element does not leave a gap in the page where it would normally have been located.
+- An element with position: fixed; is **positioned relative to the viewport**, which means it always stays in the same place even if the page is scrolled. - The top, right, bottom, and left properties are used to position the element.
+A fixed element does not leave a gap in the page where it would normally have been located (it gets out of the document flow).
 > ### **relative**
+- The element is positioned relative to its normal position, so "left:20px" adds 20 pixels to the element's LEFT position.
 > ### **absolute**
+- The element is positioned relative to its first positioned (not static) ancestor element
+- An absolute element does not leave a gap in the page where it would normally have been located (it gets out of the document flow).
+(if there isn't one - get positioned relative to the ```<html> ``` element
 > ### **sticky**
 
 ## [z-index & Stacking Order](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.g"></a>
