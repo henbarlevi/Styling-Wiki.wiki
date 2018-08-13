@@ -7,7 +7,7 @@
 > - [Pseudo Classes/Elements](#pseudpclasses)
 > - [More Css Concepts](#css.a.f)
 > - [Position](#css.a.g)
-> - [Combine Observables](#Rxjs.h)
+> - [z-index & Stacking Order](#css.a.g)
 > - [Error Handling](#Rxjs.i)
 > - [Migrate to V6.0+](#Rxjs.V6.0)
 # ===============================
@@ -260,12 +260,15 @@ HTML elements are positioned static by default. <br> Static positioned elements 
 A fixed element does not leave a gap in the page where it would normally have been located (it gets out of the document flow).
 > ### **relative**
 - The element is positioned relative to its normal position, so "left:20px" adds 20 pixels to the element's LEFT position.
+- **doesn't** gets out from the document flow
 > ### **absolute**
 - The element is positioned relative to its first positioned (not static) ancestor element
 - An absolute element does not leave a gap in the page where it would normally have been located (it gets out of the document flow).
 (if there isn't one - get positioned relative to the ```<html> ``` element
 > ### **sticky**
-
-## [z-index & Stacking Order](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.g"></a>
+- The element is positioned based on the user's scroll position
+A sticky element toggles between relative and fixed, depending on the scroll position. It is positioned relative until a given offset position is met in the viewport - then it "sticks" in place (like position:fixed).
+#### (there are position examples in 13.position.html)
+## [z-index & Stacking Order](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.h"></a> [⬆️](#cssbasics)  
 - the default z-index value of elements is auto (=0)
 - **NOTE - in order to apply z-index on element - the element position should be different then static (default) <br> otherwise it will still be 0**
