@@ -8,8 +8,6 @@
 > - [More Css Concepts](#css.a.f)
 > - [Position](#css.a.g)
 > - [z-index & Stacking Order](#css.a.h)
-> - [Error Handling](#Rxjs.i)
-> - [Migrate to V6.0+](#Rxjs.V6.0)
 # ===============================
 
 
