@@ -272,3 +272,4 @@ A sticky element toggles between relative and fixed, depending on the scroll pos
 ## [z-index & Stacking Order](https://www.w3schools.com/css/css_positioning.asp) <a name="css.a.h"></a> [⬆️](#cssbasics)  
 - the default z-index value of elements is auto (=0)
 - **NOTE - in order to apply z-index on element - the element position should be different then static (default) <br> otherwise it will still be 0**
+- Stacking context is created when applying **position: relative/sticky/absolute/fixed** together along with **z-index** and it defines the stacking behavior of the child elements along the z-index (full explanation here)[https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Positioning/Understanding_z_index/The_stacking_context]
