@@ -1,5 +1,5 @@
 # Css Advanced <a name="cssbasics"></a>☘️ 
-> - [selectors](#css.a.a)
+> - [Background & Images](#css.a.a)
 > - [Inheritance](#css.a.b)
 > - [Combinators](#css.a.c)
 > - [Box Model](#css.a.d)
@@ -12,40 +12,33 @@
 
 
 
-## Selectors  <a name="css.a.a"></a>:
-#### <b>Universal Selector</b>
-style on all the elements
+## Background & Images<a name="css.a.a"></a>:
+#### <b>background-image</b>
+set one or more images as a backround on element
 ```css
-*{
-    color:red;
+#myDiv{
+  background-image: url("freedom.jpg");
 }
 ```
-#### <b>Element Selector</b>
-equal style for chosen elements
-```html
-<h1>we are red</h1>
-<h1>we are red</h1>
-<h1>we are red</h1>
-```
+#### <b>background-color</b>
+set background color for element
+#### <b>background-position</b>
+set inital position relative to background position layer
 ```css
-h1{
-    color:red;
+#myDiv{
+       background-position: /*X:*/left 0%/*Y:*/bottom 20%; /* when not all image is displayed - the left side of the image will not be cuted out and 20% of the y axis cutted part will be from bottom*.
 }
 ```
-#### <b>Class Selector</b>
-equal style for chosen elements with the same class
-```html
-<h1 class="myclass">we are red</h1>
-<p  class="myclass">we are red</p>
-<b  class="myclass">we are red</b>
-```
+#### <b>background-size</b>
+set size of background image
 ```css
-.myclass{
-    color:red;
+#myDiv{
+    background-size: 100%;/*not necessarily will fill the entire container*/
+    background-size: cover;/*ensure that the image will always fill the entire container (will event zoom in the image to do so)*/
+    background-size: contain; /* ensure that the whole image will be displayed (no matter if it fill the whole container)*/
+
 }
 ```
-#### <b>Id Selector</b>
-style for element with the specific Id
 #### <b>Attribute Selector</b>
 equal style for chosen elements with the same Attribute
 ```html
