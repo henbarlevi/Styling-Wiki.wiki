@@ -55,7 +55,7 @@ set the scrolling behavior of the background image
 #### <b> shorthand for all above : </b>
 ```css
 #myDiv{
-*1.background-image
+/*1.background-image
  2.background-position
  3. /
  4.background-size
