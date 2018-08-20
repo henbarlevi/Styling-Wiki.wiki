@@ -61,7 +61,7 @@ set the scrolling behavior of the background image
  4.background-size
  5.background-repeat
  6.background-origin + background-clip (common/seperated value)*/
-background:/ url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box content-box;
+background: url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box content-box;
 }
 ```
 equal style for chosen elements with the same Attribute
