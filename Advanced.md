@@ -22,7 +22,8 @@ set one or more images as a backround on element
 ```
 #### <b>background-color</b>
 set background color for element
-#### <b>background-position</b> _for background image_
+#### <b>background-position</b> 
+_for background image_
 set inital position relative to background position layer
 ```css
 #myDiv{
