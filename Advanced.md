@@ -22,14 +22,14 @@ set one or more images as a backround on element
 ```
 #### <b>background-color</b>
 set background color for element
-#### <b>background-position</b>
+#### <b>background-position</b><small>for background image</small>
 set inital position relative to background position layer
 ```css
 #myDiv{
        background-position: /*X:*/left 0%/*Y:*/bottom 20%; /* when not all image is displayed - the left side of the image will not be cuted out and 20% of the y axis cutted part will be from bottom*.
 }
 ```
-#### <b>background-size</b>
+#### <b>background-size</b><small>for background image</small>
 set size of background image
 ```css
 #myDiv{
@@ -39,7 +39,14 @@ set size of background image
 
 }
 ```
-#### <b>Attribute Selector</b>
+#### <b>background-repeat</b><small>for background image</small>
+define how background are repeated
+#### <b>background-origin</b><small>for background image</small>
+set background positioning area
+#### <b>background-clip</b>
+define whether background extends underneath border
+#### <b>background-attachment</b><small>for background image</small>
+set the scrolling behavior of the background image
 equal style for chosen elements with the same Attribute
 ```html
 <button disabled></button>
