@@ -52,6 +52,18 @@ define whether background extends underneath border
 #### <b>background-attachment</b>
 _(for background image)_ 
 set the scrolling behavior of the background image
+#### <b> shorthand for all above : </b>
+```css
+#myDiv{
+*1.background-image
+ 2.background-position
+ 3. /
+ 4.background-size
+ 5.background-repeat
+ 6.background-origin + background-clip (common/seperated value)*/
+background:/ url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box content-box;
+}
+```
 equal style for chosen elements with the same Attribute
 ```html
 <button disabled></button>
