@@ -64,6 +64,30 @@ set the scrolling behavior of the background image
 background: url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box content-box;
 }
 ```
+
+### > Image
+- ```<img>``` size defualt behavior - the image size set to the element will be the defualt image size. no matter if the image container is sized.
+##### How to size the image:
+- Option 1: sizing the image element.
+```html 
+                    .main-header__brand > img {
+                        height:22px;
+                    }
+
+/*NOTE - height:100% will not work in this case because it will set the image size to his 100% size (not the container)*/
+```
+```html
+                    Option 2:
+                    -make the image wrapper - an inline block element and set its value
+                    -set the iamge size to 100%
+                    .main-header__brand{
+                        display:inline-block
+                        height:22px;
+                    }
+                    .main-header__brand > img{
+                        height:100%;
+                    }
+```
 equal style for chosen elements with the same Attribute
 ```html
 <button disabled></button>
