@@ -1,6 +1,6 @@
 # Css Advanced <a name="cssbasics"></a>☘️ 
 > - [Background & Images](#css.a.a)
-> - [Inheritance](#css.a.b)
+> - [Filters](#css.a.b)
 > - [Combinators](#css.a.c)
 > - [Box Model](#css.a.d)
 > - [Display](#css.a.e)
@@ -104,6 +104,18 @@ background: url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box co
                         height:100%;
                     }
 ```
+
+## [Filters](https://www.w3schools.com/howto/howto_css_image_effects.asp) <a name="css.a.b"></a>:
+- you can add effects like : grayscale , blur etc. to element
+- filter effects can be added to elements (not only imgs)
+```html
+    filter: grayscale(70%);
+    filter: grayscale(70%) blur(3px); /*cascading filters*/
+```
+
+
+
+
 
 
 
