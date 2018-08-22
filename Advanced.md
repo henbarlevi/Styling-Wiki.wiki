@@ -75,16 +75,18 @@ background: url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box co
 - here some gradient generators: [cssgradient](https://cssgradient.io/) , [colorzilla](http://www.colorzilla.com/gradient-editor/)
 #### multi backgrounds
 - you can set many multi background-images and 1 solid background color on the same element
-```html
+```css
+#myDiv{
     background:linear-gradient(to top ,rgba(80,68,18,0.7),transparent) , /*first background - will be on top of the image*/
     url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box content-box, /*second background*/
     purple; /*solid color background beneath*/ 
+}
 ```
 > ### Image
 - ```<img>``` size defualt behavior - the image size set to the element will be the defualt image size. no matter if the image container is sized.
 ##### How to size the image:
 - Option 1: sizing (height/width) the image element.
-```html 
+```css
                     .main-header__brand > img {
                         height:22px;
                     }
@@ -92,7 +94,7 @@ background: url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box co
 /*NOTE - height:100% will not work in this case because it will set the image size to his 100% size (not the container)*/
 ```
 - Option 2: make image container to inline block element and set its size value + set the img size (height/width) to 100%
-```html
+```css
 
                     .main-header__brand{
                         display:inline-block
