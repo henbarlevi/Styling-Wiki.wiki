@@ -114,20 +114,21 @@ background: url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box co
 ```
 ## Sizes & Units<a name="css.a.c"></a>:
 ##### the common [units](https://www.w3schools.com/cssref/css_units.asp) we can use to apply size are : 
-- em	- Relative to the font-size of the element (2em means 2 times the size of the current font)	
-- px    - pixels of the screen	
+** Relative Length **
+- em	- Relative to the font-size of the element (2em means 2 times the size of the current font)		
 - rem	- Relative to font-size of the root element	
 - vw	- Relative to 1% of the width of the viewport*	
 - vh	- Relative to 1% of the height of the viewport*	
 - vmin	- Relative to 1% of viewport's* smaller dimension	
 - vmax	- Relative to 1% of viewport's* larger dimension	
 - %	- Relative to the parent element
+** Absolute Length **
+- px    - pixels of the screen
 
+** Absolute Length ** - The absolute length units are fixed and a length expressed in any of these will appear as exactly that size.
+Absolute length units are not recommended for use on screen, because screen sizes vary so much. However, they can be used if the output medium is known, such as for print layout.
 
-
-
-
-
+** Relative Length ** - Relative length units specify a length relative to another length property. Relative length units scales better between different rendering mediums.
 
 
 
