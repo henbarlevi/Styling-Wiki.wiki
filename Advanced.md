@@ -113,16 +113,19 @@ background: url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box co
     filter: grayscale(70%) blur(3px); /*cascading filters*/
 ```
 ## Sizes & Units<a name="css.a.c"></a>:
-##### the [units](https://www.w3schools.com/cssref/css_units.asp) we can use to apply size are : 
-- em	Relative to the font-size of the element (2em means 2 times the size of the current font)	
-- ex	Relative to the x-height of the current font (rarely used)	
-- ch	Relative to width of the "0" (zero)	
-- rem	Relative to font-size of the root element	
-- vw	Relative to 1% of the width of the viewport*	
-- vh	Relative to 1% of the height of the viewport*	
-- vmin	Relative to 1% of viewport's* smaller dimension	
-- vmax	Relative to 1% of viewport's* larger dimension	
-- %	Relative to the parent element
+##### the common [units](https://www.w3schools.com/cssref/css_units.asp) we can use to apply size are : 
+- em	- Relative to the font-size of the element (2em means 2 times the size of the current font)	
+- px    - pixels of the screen	
+- rem	- Relative to font-size of the root element	
+- vw	- Relative to 1% of the width of the viewport*	
+- vh	- Relative to 1% of the height of the viewport*	
+- vmin	- Relative to 1% of viewport's* smaller dimension	
+- vmax	- Relative to 1% of viewport's* larger dimension	
+- %	- Relative to the parent element
+
+
+
+
 
 
 
