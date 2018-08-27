@@ -139,7 +139,7 @@ position:fixed;
 width:20% /*will be width of 20% of the viewport (window)*/
 }
 ```
-2. element with ```css position:fixed``` - **his containing block is the closest ancestor that has **position which is not static** and will be sized relative to that ancestor content+padding size
+2. element with ```css position:absolute``` - **his containing block is the closest ancestor that has position which is not static** and will be sized relative to that ancestor **content+padding** size
 ```html
 <div class="ancestor-1">
   <div class="ancestor-2">
@@ -158,9 +158,37 @@ width:20% /*will be width of 20% of the viewport (window)*/
  width:80%;/* 80% from the ancestor-1 div size (from the size of the content+padding) */
 }
 
-
-
 ```
+2. **element with position static/relative** - **his containing block is the closest ancestor that is a block level element** - will be sized relative to that ancestor **content only** size
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
