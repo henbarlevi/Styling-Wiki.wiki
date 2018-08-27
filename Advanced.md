@@ -105,7 +105,7 @@ background: url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box co
                     }
 ```
 
-## [Filters](https://www.w3schools.com/howto/howto_css_image_effects.asp) <a name="css.a.b"></a>:
+## [Filters](https://www.w3schools.com/howto/howto_css_image_effects.asp) <a name="css.a.b"> [⬆️](#cssbasics)</a>:
 - you can add effects like : grayscale , blur etc. to element
 - filter effects can be added to all elements (not only imgs)
 ```html
