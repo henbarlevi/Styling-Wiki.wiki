@@ -132,14 +132,14 @@ Absolute length units are not recommended for use on screen, because screen size
 
 
 #### 3 rules to remember when using sizing with percentage ( %)
-1. element with ```css position:fixed``` - **his containing block is the viewport** - which means when it get sized with % it will be relative to the viewport
+1. element with ```position:fixed``` - **his containing block is the viewport** - which means when it get sized with % it will be relative to the viewport
 ```css
 #myDiv{
 position:fixed;
 width:20% /*will be width of 20% of the viewport (window)*/
 }
 ```
-2. element with ```css position:absolute``` - **his containing block is the closest ancestor that has position which is not static** and will be sized relative to that ancestor **content+padding** size
+2. element with ```position:absolute``` - **his containing block is the closest ancestor that has position which is not static** and will be sized relative to that ancestor **content+padding** size
 ```html
 <div class="ancestor-1">
   <div class="ancestor-2">
@@ -159,7 +159,7 @@ width:20% /*will be width of 20% of the viewport (window)*/
 }
 
 ```
-2. **element with position static/relative** - **his containing block is the closest ancestor that is a block level element** - will be sized relative to that ancestor **content only** size
+3. element with **position static/relative** - **his containing block is the closest ancestor that is a block level element** - will be sized relative to that ancestor **content only** size
 
 
 
