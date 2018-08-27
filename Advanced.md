@@ -160,6 +160,8 @@ width:20% /*will be width of 20% of the viewport (window)*/
 
 ```
 3. element with **position static/relative** - **his containing block is the closest ancestor that is a block level element** - will be sized relative to that ancestor **content only** size
+##### height issue - when rule 3 (above) applied on element and the ancestor also has position static/relative. then when setting the element height - the element height will not be applied.
+(solution for that is in section 8 lecture 118)
 
 
 
