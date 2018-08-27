@@ -124,15 +124,43 @@ background: url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box co
 - %	- Relative to the parent element
 ##### Absolute Length
 - px    - pixels of the screen
-
+ 
 **Absolute Length** - The absolute length units are fixed and a length expressed in any of these will appear as exactly that size.
 Absolute length units are not recommended for use on screen, because screen sizes vary so much. However, they can be used if the output medium is known, such as for print layout.
 
 **Relative Length** - Relative length units specify a length relative to another length property. Relative length units scales better between different rendering mediums.
 
 
+#### 3 rules to remember when using sizing with percentage ( %)
+1. element with ```css position:fixed``` - **his containing block is the viewport** - which means when it get sized with % it will be relative to the viewport
+```css
+#myDiv{
+position:fixed;
+width:20% /*will be width of 20% of the viewport (window)*/
+}
+```
+2. element with ```css position:fixed``` - **his containing block is the closest ancestor that has **position which is not static** and will be sized relative to that ancestor content+padding size
+```html
+<div class="ancestor-1">
+  <div class="ancestor-2">
+    <div class="myDiv">
+    </div>
+  </div>
+</div>
+```
+```css
+.ancestor-1{
+ position:relative;
+}
+
+.myDiv{
+ position:absolute;
+ width:80%;/* 80% from the ancestor-1 div size (from the size of the content+padding) */
+}
 
 
+
+```
 
 
 
