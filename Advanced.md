@@ -112,7 +112,7 @@ background: url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box co
     filter: grayscale(70%);
     filter: grayscale(70%) blur(3px); /*cascading filters*/
 ```
-## Sizes & Units<a name="css.a.c"></a>:
+## Sizes & Units<a name="css.a.c"></a> [⬆️](#cssbasics)</a>:
 ##### the common [units](https://www.w3schools.com/cssref/css_units.asp) we can use to apply size are : 
 ###### Relative Length
 - em	- Relative to the font-size of the element (2em means 2 times the size of the current font)		
@@ -171,9 +171,64 @@ example :
  min-width:100px;/*will prevent the element to have a smaller width then 300px*/
 }
 ```
+#### Font-Sizing
+- its better not to use px when sizing font -  because it will stay permanent event if the browser setting gets changed
+- use ```em``` Or ```rem``` for font sizing for scalability  
+**em example**:
+```html
+<style>
+p {
+    font-size: 16px;
+    line-height: 2em;
+}
 
+div {
+    font-size: 30px;
+    border: 1px solid black;
+}
 
+span {
+    font-size: 0.5em;
+}
+</style>
+</head>
+<body>
 
+<p>These paragraphs have a calculated line-height of: 2x16px = 32px.</p>
+<p>These paragraphs have a calculated line-height of: 2x16px = 32px.</p>
+<p>These paragraphs have a calculated line-height of: 2x16px = 32px.</p>
+<div>The font-size of the div element is set to 30px. <span>The span element inside the div element has a font-size of 0.5em, which equals to 0.5x30 = 15px</span>.</div>
+```
+- if you prefer not to be confused by the relativity of the sizing when using **em** , you can use **rem** which always refer to the root element (html)
+```html
+<style>
+html {
+  font-size:16px;
+}
+
+div {
+  font-size: 3rem;
+  border: 1px solid black;
+}
+
+#top-div {
+  font-size: 2rem;
+  border: 1px solid red;
+}
+
+</style>
+</head>
+<body>
+
+<p>The font-size of this document is 16px.</p>
+
+<div id="top-div">
+The font-size of this div element is 2rem, which translates to 2 x the browser's font size.
+<div>The font-size of this div element is 3rem. It also shows that it does not inherit from its parent element font size.</div>
+</div>
+
+<p>The rem unit sets the font-size relative to the browsers base font-size, and will not inherit from its parents.</p>
+``` 
 
 
 
