@@ -2,6 +2,7 @@
 > - [Background & Images](#css.a.a)
 > - [Filters](#css.a.b)
 > - [Sizes & Units](#css.a.c)
+> - [Using Margin:auto to center element](#css.a.d)
 > - [Box Model](#css.a.d)
 > - [Display](#css.a.e)
 > - [Pseudo Classes/Elements](#pseudpclasses)
@@ -239,6 +240,26 @@ The font-size of this div element is 2rem, which translates to 2 x the browser's
 |  width + height 	|   [%] / [vw/vh] depends on the scenario	|
 |  min/max-width + min/max-height 	| [px]  	|
 |  top+bottom+left+right 	|   %	|
+
+
+#### Margin :auto to center element <a name="css.a.d"></a> [⬆️](#cssbasics)</a>:
+- Note - that will only work for **block level element (inline-block won't work) with an explicit assign width**
+```html
+<div>
+ <div class="myDiv">
+   this is some content
+ </div>
+</div>
+```
+```css
+.myDiv{
+  width:100px;
+  margin:0 auto;
+  background-color:red;
+}
+```
+
+
 
 
 
