@@ -247,7 +247,7 @@ The font-size of this div element is 2rem, which translates to 2 x the browser's
 ```html
 <div>
  <div class="myDiv">
-   this is some content
+   this is some centered element
  </div>
 </div>
 ```
@@ -255,7 +255,6 @@ The font-size of this div element is 2rem, which translates to 2 x the browser's
 .myDiv{
   width:100px;
   margin:0 auto;
-  background-color:red;
 }
 ```
 
