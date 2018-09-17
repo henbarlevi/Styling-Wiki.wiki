@@ -229,6 +229,16 @@ The font-size of this div element is 2rem, which translates to 2 x the browser's
 
 <p>The rem unit sets the font-size relative to the browsers base font-size, and will not inherit from its parents.</p>
 ``` 
+## Which Unit Should I Choose
+|Property   	|  "Recommended" Unit 	|
+|---	|---	|
+|  font-size (root element)	|   [-] / [%] |
+|  font-size 	|   rem	|
+|  padding + margin 	|   rem	|
+|  border 	|  px 	|
+|  width + height 	|   [%] / [vw/vh] depends on the scenario	|
+|  min/max-width + min/max-height 	| [px]  	|
+|  top+bottom+left+right 	|   %	|
 
 
 
