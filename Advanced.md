@@ -260,7 +260,7 @@ The font-size of this div element is 2rem, which translates to 2 x the browser's
 ## Responsive Web Design <a name="css.a.e"></a> [⬆️](#cssbasics)</a>:
 #### which tools do we have
 1. [**viewport meta tag**](https://www.w3schools.com/Css/css_rwd_viewport.asp) - no design changes. adjust site to device view port
-2. **Media Query** - change design depending on size
+2. [**Media Query**](https://www.w3schools.com/css/css_rwd_mediaqueries.asp) - change design depending on size
 #### [viewport meta tag](https://www.w3schools.com/Css/css_rwd_viewport.asp)
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
