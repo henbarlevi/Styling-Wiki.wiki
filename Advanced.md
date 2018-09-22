@@ -258,6 +258,10 @@ The font-size of this div element is 2rem, which translates to 2 x the browser's
 }
 ```
 ## Responsive Web Design <a name="css.a.e"></a> [⬆️](#cssbasics)</a>:
+#### Mobile First
+- Always Design for Mobile First - designing for mobile before designing for desktop or any other device (This will make the page display faster on smaller devices).
+This means that we must make some changes in our CSS.
+Instead of changing styles when the width gets smaller than 768px, we should change the design when the width gets larger than 768px. This will make our design Mobile First
 #### which tools do we have
 1. [**viewport meta tag**](https://www.w3schools.com/Css/css_rwd_viewport.asp) - no design changes. adjust site to device view port
 2. [**Media Query**](https://www.w3schools.com/css/css_rwd_mediaqueries.asp) - change design depending on size
@@ -268,9 +272,39 @@ The font-size of this div element is 2rem, which translates to 2 x the browser's
 - when using tablets and mobile phones, fixed size web pages are too large to fit the viewport of the device. To fix this,by default browsers on those devices scaling down the entire web page to fit the screen.
 its not a perfect experience for mobile users and will make the user to zoom in to read properly.
 therefore HTML5 introduced a method to let web designers take control over the viewport, through the <meta> tag.
+#### [Media Query](https://www.w3schools.com/css/css_rwd_mediaqueries.asp)
+-  @media rule that let you include a block of CSS properties only if a certain condition is true.
+```css
+/* when screen width is bigger then 600px*/
+@media (min-width: 600px) {
+    body {
+        background-color: lightblue;
+    }
+}
+```
+- **order matter** - always include the media query by order
+```css
+/*
+following order example is WRONG
+it will cause only the 600px to be implemented
+*/
+@media (min-width: 800px) {
+    #myDiv {
+        font-size: 2rem;
+    }
+}
+@media (min-width: 600px) {
+    #myDiv {
+        font-size: 2rem;
+    }
+}
+/* CORRECT ORDER */
+@media (min-width: 600px) {
+}
+@media (min-width: 800px) {
+}
 
-
-
+```
 
 
 
