@@ -305,6 +305,7 @@ it will cause only the 600px to be implemented
 }
 
 ```
+- [here you can find the right breaking points in order to cover more devices](https://www.mydevice.io/#compare-devices)
 
 
 
