@@ -282,6 +282,13 @@ therefore HTML5 introduced a method to let web designers take control over the v
     }
 }
 ```
+- **cascading conditions**
+/*when screen width is 600px or larger AND the height is 800px or larger */
+@media (min-width: 600px) and (min-height:800px){
+}
+/*when screen width is 600px or larger OR the height is 800px or larger */
+@media (min-width: 600px) ,(min-height:800px){
+}
 - **Orientation: Portrait / Landscape** - Media queries can also be used to change layout of a page depending on the orientation of the browser.
 ```css
 /*if the screen is 600px or wider and the user hold his device in the normal way (vertically)*/
