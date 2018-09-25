@@ -285,7 +285,7 @@ therefore HTML5 introduced a method to let web designers take control over the v
 - **Orientation: Portrait / Landscape** - Media queries can also be used to change layout of a page depending on the orientation of the browser.
 ```css
 /*if the screen is 600px or wider and the user hold his device in the normal way (vertically)*/
-@media (min-width: 600px) (orientation: landscape) {
+@media (min-width: 600px) and (orientation: landscape) {
     #myDiv{
         display:block;
     }
