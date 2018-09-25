@@ -257,6 +257,32 @@ The font-size of this div element is 2rem, which translates to 2 x the browser's
   margin:0 auto;
 }
 ```
+- **inline-block can be centered using:** ```text-align```
+```html
+<body>
+<div class="container">
+  <div class="inline-block">
+  <p>The content of the body element is displayed in your browser.</p>
+  </div>
+  <div class="inline-block">
+  <p>The content of the body element is displayed in your browser.</p>
+  </div>
+  <div class="inline-block">
+  <p>The content of the body element is displayed in your browser.</p>
+  </div>
+<div>
+```
+```css
+.inline-block{
+display:inline-block;
+border:1px solid black;
+width:10%;
+}
+.container{
+text-align:center;
+}
+
+```
 ## Responsive Web Design <a name="css.a.e"></a> [⬆️](#cssbasics)</a>:
 #### Mobile First
 - Always Design for Mobile First - designing for mobile before designing for desktop or any other device (This will make the page display faster on smaller devices).
