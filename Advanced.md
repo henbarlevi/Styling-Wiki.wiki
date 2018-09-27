@@ -4,8 +4,8 @@
 > - [Sizes & Units](#css.a.c)
 > - [Using Margin:auto to center element](#css.a.d)
 > - [Responsive Web Design](#css.a.e)
-> - [Display](#css.a.e)
-> - [Pseudo Classes/Elements](#pseudpclasses)
+> - [Advanced Attribute Selectors](#advancedattributeselectors)
+> - [Styling Forms](#css.a.f)
 > - [More Css Concepts](#css.a.f)
 > - [Position](#css.a.g)
 > - [z-index & Stacking Order](#css.a.h)
@@ -351,9 +351,11 @@ it will cause only the 600px to be implemented
 ```
 - [here you can find the right breaking points in order to cover more devices](https://www.mydevice.io/#compare-devices)
 
-
-
-
+## Advanced Attribute selectors <a name="advancedattributeselectors"></a> [⬆️](#cssbasics)</a>:
+## Styling Forms <a name="css.a.f"></a> [⬆️](#cssbasics)</a>:
+- NOTE - there is an example of styling form in the css/Advanced/5.forms folder
+#### The Input Default Outline
+#### restyling checkbox
 
 
 
