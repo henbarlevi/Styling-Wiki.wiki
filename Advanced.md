@@ -352,6 +352,27 @@ it will cause only the 600px to be implemented
 - [here you can find the right breaking points in order to cover more devices](https://www.mydevice.io/#compare-devices)
 
 ## Advanced Attribute selectors <a name="advancedattributeselectors"></a> [⬆️](#cssbasics)</a>:
+- select element with certain attribute : 
+```html
+<input type="text"></input>
+```
+```css
+[type]{ color :red} /*all elements that as 'type attribute*/
+```
+- select element with specific attribute value : 
+```html
+<input type="email"></input>
+```
+```css
+[type="email"]{ color :red} /*all elements that as 'type' attribute that equal 'email'*/
+```
+- element with specific attribute value in a list : 
+```html
+<p lang="en-us en-gb"></input>
+```
+```css
+[lang~="en-us"]{ color :red} /*all elements that as lang attribute that contain the value 'en-us'*/
+```
 ## Styling Forms <a name="css.a.f"></a> [⬆️](#cssbasics)</a>:
 - NOTE - there is an example of styling form in the css/Advanced/5.forms folder
 #### The Input Default Outline
