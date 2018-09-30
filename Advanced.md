@@ -355,7 +355,38 @@ it will cause only the 600px to be implemented
 ## Styling Forms <a name="css.a.f"></a> [⬆️](#cssbasics)</a>:
 - NOTE - there is an example of styling form in the css/Advanced/5.forms folder
 #### The Input Default Outline
+- certian inputs have a blue [outline](https://www.w3schools.com/Css/css_outline.asp) when they get focused
+- in order to avoid that default style:
+```css
+.signup-form input:focus,
+.signup-form select:focus{
+    outline: none;/* PREVENT THE DEFAULT BLUE OUTLINE */
+    background: #ccc;
+    border-color:#ff5454;
+}
+```
 #### restyling checkbox
+- check has a special browser default property: ```  appearance: checkbox; ```
+- in order to avoid the checkbox default style we can set it to **none** but it means that the 'x' sign will disappear also:
+```css
+/* RESTYLING CHECKBOX: */
+.signup-form input[type="checkbox"]{
+    width: 1rem;
+    height: 1rem;
+    vertical-align: bottom;
+    /* this will let us override the checkbox style (and only the size) */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    /*now we can also change the checkbox style (and not only the size)*/
+    border:1px solid #ccc;
+    background: white;
+}
+/*in order to notice if checkbox been checked or not:*/
+.signup-form input[type="checkbox"]:checked{
+    background: #ff5454;
+}
+```
 
 
 
