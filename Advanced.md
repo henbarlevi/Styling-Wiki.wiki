@@ -355,7 +355,7 @@ it will cause only the 600px to be implemented
 ## Styling Forms <a name="css.a.f"></a> [⬆️](#cssbasics)</a>:
 - NOTE - there is an example of styling form in the css/Advanced/5.forms folder
 #### The Input Default Outline
-- certian inputs have a blue [outline](https://www.w3schools.com/Css/css_outline.asp) when they get focused
+- certain inputs have a blue [outline](https://www.w3schools.com/Css/css_outline.asp) when they get focused
 - in order to avoid that default style:
 ```css
 .signup-form input:focus,
@@ -387,7 +387,8 @@ it will cause only the 600px to be implemented
     background: #ff5454;
 }
 ```
-
+#### form validation
+- you can use the ```:valid  :invalid ``` pseudo selectors or do it via class addition
 
 
 
