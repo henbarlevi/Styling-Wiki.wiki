@@ -354,21 +354,21 @@ it will cause only the 600px to be implemented
 ## Advanced Attribute selectors <a name="advancedattributeselectors"></a> [⬆️](#cssbasics)</a>:
 - select element with certain attribute : 
 ```html
-<input type="text"></input>
+<input type="text">
 ```
 ```css
 [type]{ color :red} /*all elements that as 'type attribute*/
 ```
 - select element with specific attribute value : 
 ```html
-<input type="email"></input>
+<input type="email">
 ```
 ```css
 [type="email"]{ color :red} /*all elements that as 'type' attribute that equal 'email'*/
 ```
 - element with specific attribute value in a list : 
 ```html
-<p lang="en-us en-gb"></input>
+<p lang="en-us en-gb"></p>
 ```
 ```css
 [lang~="en-us"]{ color :red} /*all elements that as lang attribute that contain the value 'en-us'*/
