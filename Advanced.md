@@ -6,7 +6,7 @@
 > - [Responsive Web Design](#css.a.e)
 > - [Advanced Attribute Selectors](#advancedattributeselectors)
 > - [Styling Forms](#css.a.f)
-> - [More Css Concepts](#css.a.f)
+> - [Text & Fonts](#css.a.g)
 > - [Position](#css.a.g)
 > - [z-index & Stacking Order](#css.a.h)
 # ===============================
@@ -410,7 +410,12 @@ it will cause only the 600px to be implemented
 ```
 #### form validation
 - you can use the ```:valid  :invalid ``` pseudo selectors or do it via class addition
-
+## Text & Fonts <a name="#css.a.g"></a> [⬆️](#cssbasics)</a>:
+- fonts are divided to generic families. each generic family contain a group of font families
+(for ex:Sans-serif is a generic family., Times new roman is a font family)
+- if font family not specified in the css - the browser font-family default will be used
+- if existing generic family specified - the browser font family default for that generic family will be used
+- ```   font-family: "Montserrat", sans-serif; ``` - it means  - use "Montserrat" font-family. if not available - use the browser default font-family for the generic family sans-serif
 
 
 
