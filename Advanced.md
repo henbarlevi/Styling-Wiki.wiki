@@ -410,13 +410,22 @@ it will cause only the 600px to be implemented
 ```
 #### form validation
 - you can use the ```:valid  :invalid ``` pseudo selectors or do it via class addition
-## Text & Fonts <a name="#css.a.g"></a> [⬆️](#cssbasics)</a>:
+## Text & Fonts <a name="#css.a.g"> [⬆️](#cssbasics)</a>:
 - fonts are divided to generic families. each generic family contain a group of font families
 (for ex:Sans-serif is a generic family., Times new roman is a font family)
 - if font family not specified in the css - the browser font-family default will be used
 - if existing generic family specified - the browser font family default for that generic family will be used
 - ```   font-family: "Montserrat", sans-serif; ``` - it means  - use "Montserrat" font-family. if not available - use the browser default font-family for the generic family sans-serif
-
+- [the fonts that users most certain own by default can be found here](https://www.cssfontstack.com/) 
+#### Import fonts with @import
+instead of using html links for fonts:
+```html
+    <link href="https://fonts.googleapis.com/css?family=Anton" rel="stylesheet">
+```
+we can do it in the css
+```css
+@import("https://fonts.googleapis.com/css?family=Anton")
+```
 
 
 
