@@ -426,9 +426,43 @@ we can do it in the css
 ```css
 @import('https://fonts.googleapis.com/css?family=Anton')
 ```
+##Font Faces
+- each **font family** can be displayed in a verity of ways by using the **font-weight** and the **font-style** properties
+- if **font-weight** not specified - the **default** is : 400 or 'normal'.
+- ```font-weight:bold``` is same as ```font-weight:700```
+- if your using google fonts you need to make sure that you imported the needed weight and style:
+```
+<!-- the following link import the font-family Montserrat in the 400 & 700 italic versions
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700i" rel="stylesheet">
 
-
-
+```
+```css
+/*now i can use the following:
+#myDiv{
+font-family:"Montserrat"
+font-weight:700;
+font-style:italic;
+}
+```
+#### [@font-face](https://www.w3schools.com/CSSref/css3_pr_font-face_rule.asp)
+- you can define your own font with @font-face:
+```css
+/* DEFINE YOUR OWN FONT */
+@font-face {
+  font-family: "myFont";/*define your own name*/
+  src: url('fonts/Montserrat-Regular.ttf');/*location of the local font file*/
+  
+}
+/*to define a different version of the same font*/
+@font-face {
+  font-family: "myFont";/*define your own name*/
+  src: url('fonts/Montserrat-BlackItalic.ttf');
+  font-weight: 700;
+  font-style: italic;
+}
+```
+- the **font formats** files that are better to use are : **.woff** (great browser support, low weight file) , **woff2** (greater compression, smaller browser support, **ttf** also ok
+- [in case you want to serve an html page with font file embedded in it - read this article](http://stephenscaff.com/articles/2013/09/font-face-and-base64-data-uri/)
 
 
 
