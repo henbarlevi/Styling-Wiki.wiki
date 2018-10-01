@@ -426,7 +426,7 @@ we can do it in the css
 ```css
 @import('https://fonts.googleapis.com/css?family=Anton')
 ```
-##Font Faces
+## Font Faces
 - each **font family** can be displayed in a verity of ways by using the **font-weight** and the **font-style** properties
 - if **font-weight** not specified - the **default** is : 400 or 'normal'.
 - ```font-weight:bold``` is same as ```font-weight:700```
@@ -463,14 +463,43 @@ font-style:italic;
 ```
 - the **font formats** files that are better to use are : **.woff** (great browser support, low weight file) , **woff2** (greater compression, smaller browser support, **ttf** also ok
 - [in case you want to serve an html page with font file embedded in it - read this article](http://stephenscaff.com/articles/2013/09/font-face-and-base64-data-uri/)
-#### more font&text properties
-[font-variant](https://www.w3schools.com/css/css_font.asp) - specifies whether or not a text should be displayed in a small-caps font.
-[letter-spacing](https://www.w3schools.com/cssref/pr_text_letter-spacing.asp) - define the spaces between the letters (in px/rem)
-[white-space](https://www.w3schools.com/CSSref/tryit.asp?filename=trycss_text_white-space) - define how white spaces is treated inside the elment
-[line-height](https://www.w3schools.com/cssref/pr_dim_line-height.asp) - specify the height of the lines
+#### more core font&text properties
+- [font-variant](https://www.w3schools.com/css/css_font.asp) - specifies whether or not a text should be displayed in a small-caps font.
+- [letter-spacing](https://www.w3schools.com/cssref/pr_text_letter-spacing.asp) - define the spaces between the letters (in px/rem)
+- [white-space](https://www.w3schools.com/CSSref/tryit.asp?filename=trycss_text_white-space) - define how white spaces is treated inside the elment
+- [line-height](https://www.w3schools.com/cssref/pr_dim_line-height.asp) - specify the height of the lines (**NOTE** - recommended to use numbers  )
+```css
+line-height:2
+```
+- [text-decoration](https://www.w3schools.com/cssref/pr_text_text-decoration.asp)
+```css
+text-decoration:underline wavy red;
+```
+- [text-shadow](https://www.w3schools.com/CSSref/css3_pr_text-shadow.asp)
 
-
-
+### [Font ShortHand](https://www.w3schools.com/cssref/pr_font_font.asp)
+- we can assign all the font related properties into the font property:
+```css
+/*SHORTHAND ORDER:
+1.font-style
+2.font-variant
+3.font-weight
+4.font-size/line-height
+5.font-family
+*/
+#myDiv{
+font: italic small-caps 700 1.2rem/2 "myFont",sans-serif;
+}
+/*same as:*/
+#myDiv{
+font-style:italic;
+font-variant:small-caps;
+font-weight:700;
+font-size:1.2rem;
+line-height:2;
+font-family:"myFont",sans-serif;
+}
+```
 
 
 
