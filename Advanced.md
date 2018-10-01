@@ -461,7 +461,8 @@ font-style:italic;
   font-style: italic;
 }
 ```
-- the **font formats** files that are better to use are : **.woff** (great browser support, low weight file) , **woff2** (greater compression, smaller browser support, **ttf** also ok
+- the **font formats** files that are better to use are : **.woff** (great browser support, low weight file) , **woff2** (greater compression, smaller browser support, **ttf** also ok.
+- [font-display](https://www.udemy.com/css-the-complete-guide-incl-flexbox-grid-sass/learn/v4/t/lecture/9615502?start=0) - determines how a font face is displayed based on whether and when it is downloaded and ready to use.
 - [in case you want to serve an html page with font file embedded in it - read this article](http://stephenscaff.com/articles/2013/09/font-face-and-base64-data-uri/)
 #### more core font&text properties
 - [font-variant](https://www.w3schools.com/css/css_font.asp) - specifies whether or not a text should be displayed in a small-caps font.
