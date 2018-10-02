@@ -26,6 +26,8 @@ flex-direction:row;
 - [flex](https://www.w3schools.com/cssref/css3_pr_flex.asp)
 - [align-self](https://www.w3schools.com/cssref/css3_pr_align-self.asp)
 #### Main Vs Cross Axis:
+- **main axis** is defined by flex-direction
+- **cross axis** runs perpendicular (אנכי) to the main axis, therefore if your flex-direction (main axis) is set to row or row-reverse the cross axis runs down the columns.
 ![Main & Cross Axis Explained](https://github.com/henbarlevi/Styling-Wiki/blob/master/app/public/css/3.Expert/1.flex/main%26cross%20Axis.png) 
 
 
