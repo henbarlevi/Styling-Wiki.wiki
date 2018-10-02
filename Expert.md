@@ -9,10 +9,17 @@
 > - [Text & Fonts](#css.a.g)
 # ===============================
 ## Flexbox <a name="css.a.a"> </a> [⬆️](#cssbasics)
-#### <b>background-image</b>
-set one or more images as a backround on element
-```css
-#myDiv{
-  background-image: url("freedom.jpg");
-}
+#### Flex Container & Flex Items
+- when applying ```display : flex``` on a container element - this **parent** become the **Flex Container**, the element children will be the **Flex Items 
+##### flex Container Properties:
+- [flex-flow](https://www.w3schools.com/cssref/css3_pr_flex-flow.asp) - shorthand property for **flex-direction** & **flex-wrap
+- [justify-content](https://www.w3schools.com/cssref/css3_pr_justify-content.asp)
+- [align-content](https://www.w3schools.com/cssref/css3_pr_align-content.asp)
+- [align-items](https://www.w3schools.com/cssref/css3_pr_align-items.asp)
+##### flex items properties
+- [order](https://www.w3schools.com/cssref/css3_pr_order.asp)
+- [flex](https://www.w3schools.com/cssref/css3_pr_flex.asp)
+- [align-self](https://www.w3schools.com/cssref/css3_pr_align-self.asp)
+
+
 ```
