@@ -7,8 +7,6 @@
 > - [Advanced Attribute Selectors](#advancedattributeselectors)
 > - [Styling Forms](#css.a.f)
 > - [Text & Fonts](#css.a.g)
-> - [Position](#css.a.g)
-> - [z-index & Stacking Order](#css.a.h)
 # ===============================
 
 
