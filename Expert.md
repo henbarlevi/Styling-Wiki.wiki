@@ -16,10 +16,17 @@
 - [justify-content](https://www.w3schools.com/cssref/css3_pr_justify-content.asp)
 - [align-content](https://www.w3schools.com/cssref/css3_pr_align-content.asp)
 - [align-items](https://www.w3schools.com/cssref/css3_pr_align-items.asp)
+- **the default flex container props**: 
+```css 
+flex-wrap:no-wrap; 
+flex-direction:row;
+```
 ##### flex items properties
 - [order](https://www.w3schools.com/cssref/css3_pr_order.asp)
 - [flex](https://www.w3schools.com/cssref/css3_pr_flex.asp)
 - [align-self](https://www.w3schools.com/cssref/css3_pr_align-self.asp)
+#### Main Vs Cross Axis:
+![Main & Cross Axis Explained](https://github.com/henbarlevi/Styling-Wiki/blob/master/app/public/css/3.Expert/1.flex/main%26cross%20Axis.png) 
 
 
-```
+
