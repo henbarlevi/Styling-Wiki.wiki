@@ -13,9 +13,10 @@
 - when applying ```display : flex``` on a container element - this **parent** become the **Flex Container**, the element children will be the **Flex Items 
 ##### flex Container Properties:
 - [flex-flow](https://www.w3schools.com/cssref/css3_pr_flex-flow.asp) - shorthand property for **flex-direction** & **flex-wrap
-- [justify-content](https://www.w3schools.com/cssref/css3_pr_justify-content.asp)
-- [align-content](https://www.w3schools.com/cssref/css3_pr_align-content.asp)
-- [align-items](https://www.w3schools.com/cssref/css3_pr_align-items.asp)
+- [justify-content](https://www.w3schools.com/cssref/css3_pr_justify-content.asp) - aligns the flexible container's items on the **main-axis**
+- [align-items](https://www.w3schools.com/cssref/css3_pr_align-items.asp) - aligns the flexible container's items on the **cross-axis**
+- [align-content](https://www.w3schools.com/cssref/css3_pr_align-content.asp) -
+
 - **the default flex container props**: 
 ```css 
 .flex-container{
