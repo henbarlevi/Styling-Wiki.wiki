@@ -9,6 +9,8 @@
 > - [Text & Fonts](#css.a.g)
 # ===============================
 ## Flexbox <a name="css.a.a"> </a> [⬆️](#cssbasics)
+- [Flexbox Exercises](https://flexboxfroggy.com/)
+- [Flexbox Playground](https://demos.scotch.io/visual-guide-to-css3-flexbox-flexbox-playground/demos/)  
 #### Flex Container & Flex Items
 - when applying ```display : flex``` on a container element - this **parent** become the **Flex Container**, the element children will be the **Flex Items 
 ##### flex Container Properties:
