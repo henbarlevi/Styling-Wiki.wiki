@@ -36,9 +36,8 @@
 - **cross axis** runs perpendicular (אנכי) to the main axis, therefore if your flex-direction (main axis) is set to row or row-reverse the cross axis runs down the columns.
 ![Main & Cross Axis Explained](https://github.com/henbarlevi/Styling-Wiki/blob/master/app/public/css/3.Expert/1.flex/main%26cross%20Axis.png) 
 #### Flexbox and Z-index
-- In the position module we learned that adding the z-index  to an element only has an effect, if the position  property with a value different from static  was applied to this element.
-
-One exception from this behaviour is flexbox: Applying the z-index  to flex-items (so the elements inside of the flex-container) will change the order of these items even if no position  property was applied.
+- In the position module we learned that adding the **z-index**  to an element **only has an effect, if the position  property with a value different from static  was applied to this element**.
+- One **exception** from this behavior is flexbox: Applying the **z-index  to flex-items (so the elements inside of the flex-container) will change the order of these items even if no position  property was applied**.
 
 
 
