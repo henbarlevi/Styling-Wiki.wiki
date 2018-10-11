@@ -28,9 +28,9 @@
 
 ```
 ##### flex items properties
-- [order](https://www.w3schools.com/cssref/css3_pr_order.asp)
+- [order](https://www.w3schools.com/cssref/css3_pr_order.asp) - change order of the item, default value :0
 - [flex](https://www.w3schools.com/cssref/css3_pr_flex.asp)
-- [align-self](https://www.w3schools.com/cssref/css3_pr_align-self.asp)
+- [align-self](https://www.w3schools.com/cssref/css3_pr_align-self.asp) - align item on the **cross-axis** (same as align-items but for specific item)
 #### Main Vs Cross Axis:
 - **main axis** is defined by flex-direction
 - **cross axis** runs perpendicular (אנכי) to the main axis, therefore if your flex-direction (main axis) is set to row or row-reverse the cross axis runs down the columns.
