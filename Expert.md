@@ -39,6 +39,10 @@
 - In the position module we learned that adding the **z-index**  to an element **only has an effect, if the position  property with a value different from static  was applied to this element**.
 - One **exception** from this behavior is flexbox: Applying the **z-index  to flex-items (so the elements inside of the flex-container) will change the order of these items even if no position  property was applied**.
 
-
+#### flex-grow & flex-shrink & flex-basis
+##### (there are examples in the repo)
+- flex-grow - define how item size should increase when there is more space available (default value:0)
+- flex-shrink - define how item size should increase when there is more space available (default value:1)
+- flex-basis - set the item width/height depend on the main-axis (if flex-direction:row will set the width, if column - the hegiht)
 
 
