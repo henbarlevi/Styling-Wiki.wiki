@@ -14,7 +14,7 @@
 #### Flex Container & Flex Items
 - when applying ```display : flex``` on a container element - this **parent** become the **Flex Container**, the element children will be the **Flex Items 
 ##### flex Container Properties:
-- [flex-flow](https://www.w3schools.com/cssref/css3_pr_flex-flow.asp) - shorthand property for **flex-direction** & **flex-wrap
+- [flex-flow](https://www.w3schools.com/cssref/css3_pr_flex-flow.asp) - shorthand property for **flex-direction** & **flex-wrap**
 - [justify-content](https://www.w3schools.com/cssref/css3_pr_justify-content.asp) - aligns the flexible container's items on the **main-axis**
 - [align-items](https://www.w3schools.com/cssref/css3_pr_align-items.asp) - aligns the flexible container's items on the **cross-axis**
 - [align-content](https://www.w3schools.com/cssref/css3_pr_align-content.asp) - similar to align-items, but instead of aligning flex items, it aligns flex lines.
@@ -29,7 +29,7 @@
 ```
 ##### flex items properties
 - [order](https://www.w3schools.com/cssref/css3_pr_order.asp) - change order of the item, default value :0
-- [flex](https://www.w3schools.com/cssref/css3_pr_flex.asp)
+- [flex](https://www.w3schools.com/cssref/css3_pr_flex.asp) - shorthand for: **flex-grow & flex-shrink & flex-basis**
 - [align-self](https://www.w3schools.com/cssref/css3_pr_align-self.asp) - align item on the **cross-axis** (same as align-items but for specific item)
 #### Main Vs Cross Axis:
 - **main axis** is defined by flex-direction
