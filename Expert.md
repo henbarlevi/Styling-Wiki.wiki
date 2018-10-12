@@ -43,6 +43,11 @@
 ##### (there are examples in the repo)
 - flex-grow - define how item size should increase when there is more space available (default value:0)
 - flex-shrink - define how item size should increase when there is more space available (default value:1)
-- flex-basis - set the item width/height depend on the main-axis (if flex-direction:row will set the width, if column - the hegiht)
-
+- flex-basis - set the item width/height depend on the main-axis (if flex-direction:row will set the width, if column - the hegiht) (if height/width already set - will overwrite them)
+- flex - flex is the shorthand to set the values for  **flex-grow & flex-shrink & flex-basis**
+```css
+.flex-item{
+flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
+}
+```
 
