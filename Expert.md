@@ -73,3 +73,19 @@ flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
 }
 
 ```
+#### 3d Transformation
+- by rotating the element on the x,y axis gives it a 3d rotation effect
+- [perspective](https://www.w3schools.com/cssref/css3_pr_perspective.asp) - The perspective property defines how far the object is away from the user. So, a lower value will result in a more intensive 3D effect than a higher value. ** use px/rem units**
+```css
+/*you can give perspective to all of the childs container by using perspective prop*/
+.container {
+perspective:(30rem);
+}
+/*--- OR ---
+give a specific element perspective by using the transform perspective function
+*/
+.container > item.1{
+ transform: perspective(30rem);
+}
+
+```
