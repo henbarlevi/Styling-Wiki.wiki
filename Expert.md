@@ -1,6 +1,6 @@
 # Css Expert <a name="cssbasics"></a>☘️ 
 > - [Flexbox](#css.a.a)
-> - [Filters](#css.a.b)
+> - [Transform](#css.a.b)
 > - [Sizes & Units](#css.a.c)
 > - [Using Margin:auto to center element](#css.a.d)
 > - [Responsive Web Design](#css.a.e)
@@ -50,4 +50,20 @@
 flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
 }
 ```
+## [Transform](https://www.w3schools.com/cssref/css3_pr_transform.asp) <a name="css.a.b"> </a> [⬆️](#cssbasics)
+- The transform property applies a 2D or 3D transformation to an element. This property allows you to rotate, scale, move, skew (להטות), etc., elements.
+[rotate]() - by default will rotate around the Z axis.
+[transform-origin]() - by default element will rotate around his center point. you can change it with transform-orign.
+[translate] - move the element.i.e translateX - move the element in x Axis. <br> can use shorthand : ```translate(xAxis,yAxis)```
+```css
+#myElement{
+     /*
+        translateX - move the element in the x axis
+        rotateZ(45deg) - can just write rotate(45deg)
+        transform-origin - by default element will rotate around his center point. you can change it with transform-orign
+     */
+    transform: rotateZ(45deg) translateX(3.5rem) translateY(-1rem);
+    transform-origin:top left/*you can also use rem and [%]*/
+}
 
+```
