@@ -1,7 +1,7 @@
 # Css Expert <a name="cssbasics"></a>☘️ 
 > - [Flexbox](#css.a.a)
 > - [Transform](#css.a.b)
-> - [Sizes & Units](#css.a.c)
+> - [Transitions & Animations](#css.a.c)
 > - [Future Proof Css](#futureproofcss)
 > - [Responsive Web Design](#css.a.e)
 > - [Advanced Attribute Selectors](#advancedattributeselectors)
@@ -96,7 +96,26 @@ perspective-origin:right;
 }
 ```
 [for deeper 3d animation understanding see to left overs videos of this module](https://www.udemy.com/css-the-complete-guide-incl-flexbox-grid-sass/learn/v4/t/lecture/9669550?start=0)
-
+## Transition & Animation <a name="css.a.c"> </a> [⬆️](#cssbasics)
+#### [Transition](https://www.w3schools.com/css/css3_transitions.asp)
+- transitions allows you to change property values smoothly (from one value to another), over a given duration.
+- the transition setting : ``` transition: <transition-property> <transition-duration> <transition-timing-function> <OPTIONAL transition-delay>```
+1. transition-property - Specifies the name of the CSS property the transition effect is for .can be: ```all```
+2. transition-duration - examples: 200ms | 0.5s 
+3. transition-timing-function - examples : linear|ease|ease-in|ease-out|ease-in-out
+4. transition-delay - delay time before the transition starts. examples : 200ms | 0.5s 
+```css
+/*Transition : <property-to-transition> <time-of-transition>*/
+.modal {
+opacity:0;
+transform:translateY(-3rem);
+transition: opacity 400ms , transform 300ms;
+ } /*let's assume all other needed props for the modal are declared*/
+.modal--open {
+ opacity:1;
+transform:translateY(0);
+}
+```
 ## Future Proof Css <a name="futureproofcss"> </a> [⬆️](#cssbasics)
 #### Use the following Topics in order to make a future proof & scaleable css code:
 - **Choosing Class Names** 
