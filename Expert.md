@@ -52,9 +52,12 @@ flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
 ```
 ## [Transform](https://www.w3schools.com/cssref/css3_pr_transform.asp) <a name="css.a.b"> </a> [⬆️](#cssbasics)
 - The transform property applies a 2D or 3D transformation to an element. This property allows you to rotate, scale, move, skew (להטות), etc., elements.
-[rotate]() - by default will rotate around the Z axis.
-[transform-origin]() - by default element will rotate around his center point. you can change it with transform-orign.
-[translate] - move the element.i.e translateX - move the element in x Axis. <br> can use shorthand : ```translate(xAxis,yAxis)```
+#### transform props 
+- [rotate]() - **rotate element. by default will rotate around the Z axis**.
+- [transform-origin]() - by default element will rotate around his center point. you can change it with transform-orign.
+- [translate]() - **move the element** .i.e translateX - move the element in x Axis. <br> can use shorthand : ```translate(xAxis,yAxis)```
+- [skew]() - skew the element(הטיה).by default will skew on the x axis. in order to skew it on the different X&Y axis : ```skew:(X,Y)```
+- [scale]() - resize the element. by default will scale on both y&x axis (in order to keep aspect ration). if you want to scale on 1 axis use scaleX and scaleY
 ```css
 #myElement{
      /*
@@ -64,6 +67,9 @@ flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
      */
     transform: rotateZ(45deg) translateX(3.5rem) translateY(-1rem);
     transform-origin:top left/*you can also use rem and [%]*/
+}
+#myElement2{
+    transform: skew(-20deg) scale(1.2) translateY(-1rem);
 }
 
 ```
