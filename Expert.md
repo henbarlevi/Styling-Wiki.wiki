@@ -2,7 +2,7 @@
 > - [Flexbox](#css.a.a)
 > - [Transform](#css.a.b)
 > - [Sizes & Units](#css.a.c)
-> - [Using Margin:auto to center element](#css.a.d)
+> - [Future Proof Css](#futureproofcss)
 > - [Responsive Web Design](#css.a.e)
 > - [Advanced Attribute Selectors](#advancedattributeselectors)
 > - [Styling Forms](#css.a.f)
@@ -93,5 +93,21 @@ give a specific element perspective by using the transform perspective function
 ```css
 .container {
 perspective-origin:right;
+}
+```
+[for deeper 3d animation understanding see to left overs videos of this module](https://www.udemy.com/css-the-complete-guide-incl-flexbox-grid-sass/learn/v4/t/lecture/9669550?start=0)
+
+## Future Proof Css <a name="futureproofcss"> </a> [⬆️](#cssbasics)
+#### Use the following features in order to make a future proof css code:
+- [css variables](https://www.w3schools.com/css/css3_variables.asp) - now variables can be declared also in css (but i prefer using them in scss)
+- [Vendor Prefix] - use it to support older browsers and upcoming browsers. for ex:
+```css
+#myDiv{
+/*in order to set display flex in older browsers*/
+display : -webkit-box; /*support old safari browsers*/
+display:-ms-flexbox;
+display:-webkit-flex; /*support newer(upcoming) safari browsers*/
+/*the normal syntax:*/
+display:flex;
 }
 ```
