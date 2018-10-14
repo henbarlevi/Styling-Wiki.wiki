@@ -98,7 +98,7 @@ perspective-origin:right;
 [for deeper 3d animation understanding see to left overs videos of this module](https://www.udemy.com/css-the-complete-guide-incl-flexbox-grid-sass/learn/v4/t/lecture/9669550?start=0)
 
 ## Future Proof Css <a name="futureproofcss"> </a> [⬆️](#cssbasics)
-#### Use the following features in order to make a future proof css code:
+#### Use the following Topics in order to make a future proof & scaleable css code:
 - [css variables](https://www.w3schools.com/css/css3_variables.asp) - now variables can be declared also in css (but i prefer using them in scss)
 - [Vendor Prefix] - use it to support older browsers and upcoming browsers. for ex:
 ```css
@@ -111,3 +111,15 @@ display:-webkit-flex; /*support newer(upcoming) safari browsers*/
 display:flex;
 }
 ```
+[online css prefixer](https://autoprefixer.github.io/)
+- [@support](https://developer.mozilla.org/en-US/docs/Web/CSS/@supports) - will execute css code only of propety&value are supported by the browser
+```css
+@supports(prop:value) {
+	/* more styles */
+}
+@supports (display: flex) {
+	div { display: flex; }
+}
+```
+- **polyfills** - js package that make css features be available in older browsers (**NOTE - js has to be loaded therefore it effects the performance of the page**) for ex: old browsers not supporting the rem size unit - there is a pollyfill that change all rem to px size.
+- **Cross-Browser Inconsistencies** - each browser has its own default style to elements. therefore we might want to add to use normalize.css package that reset all default styles (for ex. set all margin of elements to 0) or do it manually (for ex. in our project we set ``` *{box-sizing:border-box}```). **Note that normalize might add some extra usless size to the files because it reset a lot of elements and we might not need that.
