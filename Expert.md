@@ -99,6 +99,21 @@ perspective-origin:right;
 
 ## Future Proof Css <a name="futureproofcss"> </a> [⬆️](#cssbasics)
 #### Use the following Topics in order to make a future proof & scaleable css code:
+- **Choosing Class Names** 
+> 1. use kebab-case: Do: ✔️```main-header``` Don't:❌ ```mainHeader``` css is case insensetive  
+> 2. name by feature and not by the style Do ✔️ ```.page-title``` Don't ❌ ```.title-blue```
+> 3. [use the convention BEM](http://getbem.com/naming/) : 
+```css
+/*THE CONVETION : 
+.<Block>__<Element>--<Modifier*/
+.main-menu__item--big-size
+.form { }
+.form--theme-xmas { }
+.form--simple { }
+.form__input { }
+.form__submit { }
+.form__submit--disabled { }
+```
 - [css variables](https://www.w3schools.com/css/css3_variables.asp) - now variables can be declared also in css (but i prefer using them in scss)
 - [Vendor Prefix] - use it to support older browsers and upcoming browsers. for ex:
 ```css
