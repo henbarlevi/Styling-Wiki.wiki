@@ -159,7 +159,8 @@ transition:/*won't work:*/ display 0.2sec ,
 animation: wiggle 5s linear 2s infinite alternate forwards;
 }
 ```
-
+##### animation & Js
+- you can hook to animations events using js such as : [animaitonstart](https://www.w3schools.com/jsref/event_animationstart.asp), [animationend](https://www.w3schools.com/jsref/event_animationend.asp) and [animationiteration](https://www.w3schools.com/jsref/event_animationiteration.asp)
 ## Future Proof Css <a name="futureproofcss"> </a> [⬆️](#cssbasics)
 #### Use the following Topics in order to make a future proof & scaleable css code:
 - **Choosing Class Names** 
