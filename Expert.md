@@ -135,6 +135,30 @@ transition:/*won't work:*/ display 0.2sec ,
 ```
 #### [Animation](https://www.w3schools.com/css/css3_transitions.asp)
 - animation is a sort of transition but more complex
+- first you need to the define the animation using ```@keyframes``` with the name of the animation. 
+> you can define only 2 keyframes:
+```css
+@keyframes wiggle{
+    from {transform: translateZ(-10deg);}
+    to {transform: translateZ(10deg);}
+}
+```
+> or make a more complex animnation using **multi keyframes**
+```css
+@keyframes colorful {
+    0%   {background-color: red;}
+    25%  {background-color: yellow;}
+    50%  {background-color: blue;}
+    100% {background-color: green;}
+}
+```
+- then you set the animation on the element
+- **[animation](https://www.w3schools.com/css/css3_animations.asp) : <animation-name> <animation-duration> <animation-timing-function> <animation-delay(start delay)> <number-of-iterations> <animation-direction> <animation-fill-mode> <animation-play-state>**
+```css
+#myDiv{
+animation: wiggle 5s linear 2s infinite alternate forwards;
+}
+```
 
 ## Future Proof Css <a name="futureproofcss"> </a> [⬆️](#cssbasics)
 #### Use the following Topics in order to make a future proof & scaleable css code:
