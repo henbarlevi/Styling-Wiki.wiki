@@ -153,7 +153,7 @@ transition:/*won't work:*/ display 0.2sec ,
 }
 ```
 - then you set the animation on the element
-- **[animation](https://www.w3schools.com/css/css3_animations.asp) : <animation-name> <animation-duration> <animation-timing-function> <animation-delay(start delay)> <number-of-iterations> <animation-direction> <animation-fill-mode> <animation-play-state>**
+- **[animation](https://www.w3schools.com/css/css3_animations.asp) : <animation-name> <animation-duration> <animation-timing-function> <animation-delay> <number-of-iterations> <animation-direction> <animation-fill-mode> <animation-play-state>**
 ```css
 #myDiv{
 animation: wiggle 5s linear 2s infinite alternate forwards;
