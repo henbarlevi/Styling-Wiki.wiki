@@ -55,6 +55,7 @@ flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
 #### transform props 
 - [rotate]() - **rotate element. by default will rotate around the Z axis**.
 - [transform-origin]() - by default element will rotate around his center point. you can change it with transform-orign.
+![example of transform-origin](https://github.com/henbarlevi/Styling-Wiki/blob/master/app/public/css/3.Expert/2.transform/packages/rotateZ%2Btransform-origin.png)
 - [translate]() - **move the element** .i.e translateX - move the element in x Axis. <br> can use shorthand : ```translate(xAxis,yAxis)```
 - [skew]() - skew the element(הטיה).by default will skew on the x axis. in order to skew it on the different X&Y axis : ```skew:(X,Y)```
 - [scale]() - resize the element. by default will scale on both y&x axis (in order to keep aspect ration). if you want to scale on 1 axis use scaleX and scaleY
@@ -100,9 +101,9 @@ perspective-origin:right;
 #### [Transition](https://www.w3schools.com/css/css3_transitions.asp)
 - transitions allows you to change property values smoothly (from one value to another), over a given duration.
 - the transition setting : ``` transition: <transition-property> <transition-duration> <transition-timing-function> <OPTIONAL transition-delay>```
-1. transition-property - Specifies the name of the CSS property the transition effect is for .can be: ```all```
+1. transition-property - Specifies the name of the CSS property the transition effect is for .can be: ```all``` Or any other property
 2. transition-duration - examples: 200ms | 0.5s 
-3. transition-timing-function - examples : linear|ease|ease-in|ease-out|ease-in-out
+3. transition-timing-function - examples : linear|ease|ease-in|ease-out|ease-in-out | [here is an helpful cheatsheet](https://easings.net/)
 4. transition-delay - delay time before the transition starts. examples : 200ms | 0.5s 
 ```css
 /*Transition : <property-to-transition> <time-of-transition>*/
@@ -116,6 +117,25 @@ transition: opacity 400ms , transform 300ms;
 transform:translateY(0);
 }
 ```
+#### Transition With Display
+- you can't make any transition with display. even if you make the tranistion on other properties:
+```css
+/*WONT WORK:*/
+.backdrop{
+  display : none;
+  opacity:0;
+transition:/*won't work:*/ display 0.2sec , 
+           /*also won't work because of the display*/opacity 400ms ;
+ } 
+.backdrop--open {
+  opacity:1;
+  display: block;
+}
+/*a workaround that will make it work will be to make the transition only on the opacity add the display:block by clicking through js and only after that add the .backdrop--open to the element (example is in the repo)
+```
+#### [Animation](https://www.w3schools.com/css/css3_transitions.asp)
+- animation is a sort of transition but more complex
+
 ## Future Proof Css <a name="futureproofcss"> </a> [⬆️](#cssbasics)
 #### Use the following Topics in order to make a future proof & scaleable css code:
 - **Choosing Class Names** 
