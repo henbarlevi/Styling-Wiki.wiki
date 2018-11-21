@@ -35,17 +35,25 @@ h1{
 #### <b>Class Selector</b>
 equal style for chosen elements with the same class
 ```html
-<h1 class="myclass">we are red</h1>
-<p  class="myclass">we are red</p>
-<b  class="myclass">we are red</b>
+<h1 class="my-class">we are red</h1>
+<p  class="my-class">we are red</p>
+<b  class="my-class">we are red</b>
 ```
 ```css
-.myclass{
+.my-class{
     color:red;
 }
 ```
 #### <b>Id Selector</b>
 style for element with the specific Id
+```html
+<p  id="my-p">we are red</p>
+```
+```css
+#my-p{
+color:red;
+}
+```
 #### <b>Attribute Selector</b>
 equal style for chosen elements with the same Attribute
 ```html
@@ -58,7 +66,7 @@ equal style for chosen elements with the same Attribute
 }
 ```
 when using selectors:
-* use the dash convention (for x: 👍 "my-class"  instead of 👎 "myClass")
+* use the dash convention (for ex: 👍 "my-class"  instead of 👎 "myClass")
 ### selectors Priority from low to high:
 1. universial (*)
 2. tag /pseudo-elements (`<h1>`)
