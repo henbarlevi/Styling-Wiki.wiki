@@ -82,7 +82,7 @@ background: url("freedom.jpg") left 10% bottom 20%/cover no-repeat border-box co
 }
 ```
 > ### Image
-- ```<img>``` size defualt behavior - the image size set to the element will be the defualt image size. no matter if the image container is sized.
+- ```<img>``` size defualt behavior - the image size set to the ```<img> ``` element will be the **default image size**. no matter if the image container is sized.
 ##### How to size the image:
 - Option 1: sizing (height/width) the image element.
 ```css
