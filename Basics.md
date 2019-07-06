@@ -152,7 +152,7 @@ border : 2px dashed orange;
 ```
 #### Height&Width 
 * Width -block level elements are set to 100% Width by Default
-* height - when setting 100% - by default it will be 100% available height given by the parent (not necessarily 100% of the page) (exception when using viewport units- vh/vm)
+* height - when setting 100% - by default it will be 100% available height given by the parent (not necessarily 100% of the page) (exception when using [viewport units](https://www.w3schools.com/cssref/css_units.asp)- vh/vw)
  
 #### box-sizing
 * box-sizing - by default all element's width and height calculated by "box-sizing : content-box"
