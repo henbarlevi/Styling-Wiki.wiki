@@ -288,6 +288,7 @@ This means that we must make some changes in our CSS.
 Instead of changing styles when the width gets smaller than 768px, we should change the design when the width gets larger than 768px. This will make our design Mobile First
 #### which tools do we have
 1. [**viewport meta tag**](https://www.w3schools.com/Css/css_rwd_viewport.asp) - no design changes. adjust site to device view port
+- there is [**more attributes options**](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag) for this meta tag
 2. [**Media Query**](https://www.w3schools.com/css/css_rwd_mediaqueries.asp) - change design depending on size
 #### [viewport meta tag](https://www.w3schools.com/Css/css_rwd_viewport.asp)
 ```html
