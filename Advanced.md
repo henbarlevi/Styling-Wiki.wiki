@@ -296,8 +296,8 @@ Instead of changing styles when the width gets smaller than 768px, we should cha
 - when using tablets and mobile phones, fixed size web pages are too large to fit the viewport of the device. To fix this,by default browsers on those devices scaling down the entire web page to fit the screen.
 its not a perfect experience for mobile users and will make the user to zoom in to read properly.
 therefore HTML5 introduced a method to let web designers take control over the viewport, through the <meta> tag.
-#### [Media Query](https://www.w3schools.com/css/css_rwd_mediaqueries.asp)
 - there is [**more attributes options**](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag) for this meta tag
+#### [Media Query](https://www.w3schools.com/css/css_rwd_mediaqueries.asp)
 -  @media rule that let you include a block of CSS properties only if a certain condition is true.
 ```css
 /* when screen width is bigger then 600px*/
