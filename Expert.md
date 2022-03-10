@@ -66,7 +66,8 @@ can be used for `grid-rows` and `grid-columns` values. It stands for “fraction
 - **min-content** - represents the intrinsic minimum width of the content.
 For text content this means that the content will take all soft-wrapping opportunities,
 becoming as small as the longest word.
-
+- **max-content** - represents the intrinsic maximum width of the content. 
+For text content this means that the content will not wrap at all even if it causes overflows
 #### cell location & size
 
 
