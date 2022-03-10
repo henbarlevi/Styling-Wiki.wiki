@@ -53,8 +53,13 @@ flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
 ```
 ## Grid <a name="grid"> </a> [⬆️](#cssexpert)
 #### grid size & cells amount
-- [**grid-template-columns**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns)
-- repeat
+- [**grid-template-columns**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns) - define grid columns amount & size
+- [**grid-template-rows**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-rows) - define grid columns amount & size
+- [**repeat-template-area**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) - assign names to the cells in the grid
+- **repeat(<number>/<size unit>)** - can be used for define cells amount & size shorthand
+- **minmax()** - can be used for cell min max size
+- **gap** - define x/y gaps between cells
+
 #### cell location & size
 
 ## [Transform](https://www.w3schools.com/cssref/css3_pr_transform.asp) <a name="transform"> </a> [⬆️](#cssexpert)
