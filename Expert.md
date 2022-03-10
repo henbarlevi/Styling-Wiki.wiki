@@ -60,6 +60,10 @@ flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
 - **minmax()** - can be used for cell min max size
 - **gap** - define x/y gaps between cells
 - **fr** - size unit like px/%/em etc.
+- **min-content** - represents the intrinsic minimum width of the content.
+For text content this means that the content will take all soft-wrapping opportunities,
+becoming as small as the longest word.
+
 can be used for `grid-rows` and `grid-columns` values. It stands for “fraction of available space" 
 (for ex: if grid contain 3 columns that each one is `1fr` - each fr is 33.3% from the whole space)
 #### cell location & size
