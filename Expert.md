@@ -56,7 +56,7 @@ flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
 - [**grid-template-columns**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns) - define grid columns amount & size
 - [**grid-template-rows**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-rows) - define grid columns amount & size
 - [**repeat-template-area**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) - assign names to the cells in the grid
-- **repeat(<number>/<size unit>)** - can be used for define cells amount & size shorthand
+- **repeat({number}/{size unit})** - can be used for define cells amount & size shorthand
 - **minmax()** - can be used for cell min max size
 - **gap** - define x/y gaps between cells
 - **fr** - size unit like px/%/em etc.
