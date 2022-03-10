@@ -53,6 +53,7 @@ flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
 ```
 ## Grid <a name="grid"> </a> [⬆️](#cssexpert)
 #### grid size & cells amount
+- [**grid-template-columns**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns)
 - repeat
 #### cell location & size
 
