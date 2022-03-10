@@ -1,14 +1,15 @@
-# Css Expert <a name="cssbasics"></a>☘️ 
-> - [Flexbox](#css.a.a)
-> - [Transform](#css.a.b)
-> - [Transitions & Animations](#css.a.c)
+# Css Expert <a name="cssexpert"></a>☘️ 
+> - [Flexbox](#flexbox)
+> - [Grid](#grid)
+> - [Transform](#transform)
+> - [Transitions & Animations](#transitionsandanimation)
 > - [Future Proof Css](#futureproofcss)
-> - [Responsive Web Design](#css.a.e)
+> - [Responsive Web Design](#responsivewebdesign)
 > - [Advanced Attribute Selectors](#advancedattributeselectors)
-> - [Styling Forms](#css.a.f)
-> - [Text & Fonts](#css.a.g)
+> - [Styling Forms](#stylingforms)
+> - [Text & Fonts](#textandfonts)
 # ===============================
-## Flexbox <a name="css.a.a"> </a> [⬆️](#cssbasics)
+## Flexbox <a name="flexbox"> </a> [⬆️](#cssexpert)
 - [Flexbox Exercises](https://flexboxfroggy.com/)
 - [Flexbox Playground](https://demos.scotch.io/visual-guide-to-css3-flexbox-flexbox-playground/demos/)  
 #### Flex Container & Flex Items
@@ -50,7 +51,12 @@
 flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
 }
 ```
-## [Transform](https://www.w3schools.com/cssref/css3_pr_transform.asp) <a name="css.a.b"> </a> [⬆️](#cssbasics)
+## Grid <a name="grid"> </a> [⬆️](#cssexpert)
+#### grid size & cells amount
+- repeat
+#### cell location & size
+
+## [Transform](https://www.w3schools.com/cssref/css3_pr_transform.asp) <a name="transform"> </a> [⬆️](#cssexpert)
 - The transform property applies a 2D or 3D transformation to an element. This property allows you to rotate, scale, move, skew (להטות), etc., elements.
 #### transform props 
 - [rotate]() - **rotate element. by default will rotate around the Z axis**.
@@ -97,7 +103,7 @@ perspective-origin:right;
 }
 ```
 [for deeper 3d animation understanding see to left overs videos of this module](https://www.udemy.com/css-the-complete-guide-incl-flexbox-grid-sass/learn/v4/t/lecture/9669550?start=0)
-## Transition & Animation <a name="css.a.c"> </a> [⬆️](#cssbasics)
+## Transition & Animation <a name="transitionandanimation"> </a> [⬆️](#cssexpert)
 #### [Transition](https://www.w3schools.com/css/css3_transitions.asp)
 - transitions allows you to change property values smoothly (from one value to another), over a given duration.
 - the transition setting : ``` transition: <transition-property> <transition-duration> <transition-timing-function> <OPTIONAL transition-delay>```
@@ -161,7 +167,7 @@ animation: wiggle 5s linear 2s infinite alternate forwards;
 ```
 ##### animation & Js
 - you can hook to animations events using js such as : [animaitonstart](https://www.w3schools.com/jsref/event_animationstart.asp), [animationend](https://www.w3schools.com/jsref/event_animationend.asp) and [animationiteration](https://www.w3schools.com/jsref/event_animationiteration.asp)
-## Future Proof Css <a name="futureproofcss"> </a> [⬆️](#cssbasics)
+## Future Proof Css <a name="futureproofcss"> </a> [⬆️](#cssexpert)
 #### Use the following Topics in order to make a future proof & scaleable css code:
 - **Choosing Class Names** 
 > 1. use kebab-case: Do: ✔️```main-header``` Don't:❌ ```mainHeader``` css is case insensetive  
