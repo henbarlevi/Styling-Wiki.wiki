@@ -56,6 +56,33 @@ flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
 - [**grid-template-columns**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns) - define grid columns amount & size
 - [**grid-template-rows**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-rows) - define grid columns amount & size
 - [**repeat-template-area**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) - assign names to the cells in the grid
+```css
+#page {
+  display: grid;
+  grid-template-areas: "head head"
+                       "nav  main"
+                       "nav  foot";
+  grid-template-rows: 50px 1fr 30px;
+  grid-template-columns: 150px 1fr;
+}
+
+#page > header {
+  grid-area: head;
+}
+
+#page > nav {
+  grid-area: nav;
+}
+
+#page > main {
+  grid-area: main;
+}
+
+#page > footer {
+  grid-area: foot;
+}
+
+```
 - [**gap**](https://developer.mozilla.org/en-US/docs/Web/CSS/gap) - define x/y gaps between cells
 - **repeat({number}/{size unit})** - can be used for define cells amount & size shorthand
 - **minmax()** - can be used for cell min max size
@@ -68,6 +95,17 @@ For text content this means that the content will take all soft-wrapping opportu
 becoming as small as the longest word.
 - **max-content** - represents the intrinsic maximum width of the content. 
 For text content this means that the content will not wrap at all even if it causes overflows
+- **auto-fit & auto-fill** - tell the browser to handle the column/rows sizing and element wrapping for us
+(we don't know how many items we will have)
+```css
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+```
+`auto-fill` FILLS the row with as many columns as it can fit.
+`auto-fit` FITS the CURRENTLY AVAILABLE columns into the space by expanding them so that they take up any available space.
+
 #### cell location & size
 
 
