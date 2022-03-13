@@ -118,9 +118,10 @@ For text content this means that the content will not wrap at all even if it cau
 `auto-fill` FILLS the row with as many columns as it can fit.
 `auto-fit` FITS the CURRENTLY AVAILABLE columns into the space by expanding them so that they take up any available space.
 
-#### cell location & size
-
-
+#### Specific cell location & size
+- [**grid-column**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-column) - shorthand for `grid-column-end` & `grid-column-start` specifies a grid item's size and location within a grid column
+```grid-column: 1 / 3;``` means the cell will take width size of 2 columns in the location from line 1 to line 3
+- [**grid-row**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-row) - shorthand for `grid-row-end` & `grid-column-row`
 
 ## [Transform](https://www.w3schools.com/cssref/css3_pr_transform.asp) <a name="transform"> </a> [⬆️](#cssexpert)
 - The transform property applies a 2D or 3D transformation to an element. This property allows you to rotate, scale, move, skew (להטות), etc., elements.
