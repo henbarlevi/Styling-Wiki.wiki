@@ -95,7 +95,7 @@ For text content this means that the content will take all soft-wrapping opportu
 becoming as small as the longest word.
 - **max-content** - represents the intrinsic maximum width of the content. 
 For text content this means that the content will not wrap at all even if it causes overflows
-- **auto-fit & auto-fill** - tell the browser to handle the column/rows sizing and element wrapping for us
+- **auto-fit & auto-fill** - tell the browser to handle the column sizing and element wrapping for us
 (we don't know how many items we will have)
 ```css
 .container {
