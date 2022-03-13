@@ -83,6 +83,18 @@ flex: /*flex-grow*/ 1 /*flex-shrink*/ 2 /*flex-basis*/ 30rem;
 }
 
 ```
+- [**grid-template**]() - shorthand for setting `grid-template-rows`, `grid-template-columns`, and `grid-template-areas`;
+```scss
+//grid-template: <grid-template-rows> / <grid-template-columns>;
+  grid-template: 100px 150px / repeat(3, 1fr);
+```
+![image](https://user-images.githubusercontent.com/21140848/158052541-2455d0b3-56eb-4470-bdb9-baaedda0f1a3.png)
+
+```scss
+//grid-template: <grid-template-areas> <grid-template-rows> / <grid-template-columns>;
+  grid-template: "a a b" 50px
+                 "a a b" 100px  / 1fr 2fr 1fr;
+```
 - [**gap**](https://developer.mozilla.org/en-US/docs/Web/CSS/gap) - define x/y gaps between cells
 - **repeat({number}/{size unit})** - can be used for define cells amount & size shorthand
 - **minmax()** - can be used for cell min max size
