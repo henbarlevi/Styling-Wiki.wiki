@@ -117,6 +117,41 @@ For text content this means that the content will not wrap at all even if it cau
 ```
 `auto-fill` FILLS the row with as many columns as it can fit.
 `auto-fit` FITS the CURRENTLY AVAILABLE columns into the space by expanding them so that they take up any available space.
+`grid-auto-flow` controls how the auto-placement algorithm works. specifying exactly how auto-placed items get flowed into the grid.
+row – tells the auto-placement algorithm to fill in each row in turn, adding new rows as necessary (default).
+column – tells the auto-placement algorithm to fill in each column in turn, adding new columns as necessary.
+
+```
+.container {
+  display: grid;
+  gap: 15px;
+  grid-template: repeat(4, 1fr) / repeat(3, 1fr);
+  grid-auto-flow: column;
+}
+
+#item3 {
+  grid-area: 1 / 3 / span 3 / 4;
+}
+```
+![image](https://user-images.githubusercontent.com/21140848/160829756-8021f6ca-67a3-4d86-b50f-ed826bd2ef20.png)
+dense – tells the auto-placement algorithm to attempt to fill in holes earlier in the grid if smaller items come up later.
+```
+.container {
+  display: grid;
+  gap: 15px;
+  grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+  grid-auto-flow: dense;
+}
+
+#item1 {
+  grid-column: auto / span 2;
+}
+
+#item2 {
+  grid-column: auto / span 2;
+}
+```
+![image](https://user-images.githubusercontent.com/21140848/160830094-5045db63-b33a-4c41-967b-d9c0eb38ae85.png)
 
 #### Specific cell location & size
 - [**grid-column**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-column) - shorthand for `grid-column-end` & `grid-column-start` specifies a grid item's size and location within a grid column
