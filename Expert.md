@@ -117,9 +117,9 @@ For text content this means that the content will not wrap at all even if it cau
 ```
 `auto-fill` FILLS the row with as many columns as it can fit.
 `auto-fit` FITS the CURRENTLY AVAILABLE columns into the space by expanding them so that they take up any available space.
-`grid-auto-flow` controls how the auto-placement algorithm works. specifying exactly how auto-placed items get flowed into the grid.
-row – tells the auto-placement algorithm to fill in each row in turn, adding new rows as necessary (default).
-column – tells the auto-placement algorithm to fill in each column in turn, adding new columns as necessary.
+- **grid-auto-flow** - controls how the auto-placement algorithm works. specifying exactly how auto-placed items get flowed into the grid.
+`row` – tells the auto-placement algorithm to fill in each row in turn, adding new rows as necessary (default).
+`column` – tells the auto-placement algorithm to fill in each column in turn, adding new columns as necessary.
 
 ```
 .container {
@@ -134,7 +134,7 @@ column – tells the auto-placement algorithm to fill in each column in turn, ad
 }
 ```
 ![image](https://user-images.githubusercontent.com/21140848/160829756-8021f6ca-67a3-4d86-b50f-ed826bd2ef20.png)
-dense – tells the auto-placement algorithm to attempt to fill in holes earlier in the grid if smaller items come up later.
+`dense` – tells the auto-placement algorithm to attempt to fill in holes earlier in the grid if smaller items come up later.
 ```
 .container {
   display: grid;
