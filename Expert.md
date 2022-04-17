@@ -154,7 +154,7 @@ For text content this means that the content will not wrap at all even if it cau
 ![image](https://user-images.githubusercontent.com/21140848/160830094-5045db63-b33a-4c41-967b-d9c0eb38ae85.png)
 - **[grid-auto-columns](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-auto-columns) & [grid-auto-rows](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-auto-rows)** - [implicit grid](https://css-tricks.com/difference-explicit-implicit-grids/)
 - **[justify-items](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-items) & [align-items](https://developer.mozilla.org/en-US/docs/Web/CSS/align-items)** - aligns the items inside their grid areas on the inline/block axis
-
+- **[justify-self]() & [align-self]** - same as justify-items & align-items but for specific items.
 #### Specific cell location & size
 - [**grid-column**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-column) - shorthand for `grid-column-end` & `grid-column-start` specifies a grid item's size and location within a grid column
 ```grid-column: 1 / 3;``` means the cell will take width size of 2 columns in the location from line 1 to line 3
