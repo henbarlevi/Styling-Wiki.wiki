@@ -155,7 +155,7 @@ For text content this means that the content will not wrap at all even if it cau
 - **[grid-auto-columns](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-auto-columns) & [grid-auto-rows](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-auto-rows)** - [implicit grid](https://css-tricks.com/difference-explicit-implicit-grids/)
 - **[justify-items](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-items) & [align-items](https://developer.mozilla.org/en-US/docs/Web/CSS/align-items)** - aligns the items inside their grid areas on the inline/block axis. **[place-items](https://developer.mozilla.org/en-US/docs/Web/CSS/place-items)** is a shorthand for both
 - **[justify-self]() & [align-self]()** - same as justify-items & align-items but for specific items. **[place-self]()** is a shorthand for both
-- **[justify-content](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content)** - defines how the browser distributes space between and around content items along the inline axis of a grid container.
+- **[justify-content](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content) & [align-content]()** - defines how the browser distributes space between and around content items along the inline axis (justify) & block axis (align) of a grid container.
 #### Specific cell location & size
 - [**grid-column**](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-column) - shorthand for `grid-column-end` & `grid-column-start` specifies a grid item's size and location within a grid column
 ```grid-column: 1 / 3;``` means the cell will take width size of 2 columns in the location from line 1 to line 3
