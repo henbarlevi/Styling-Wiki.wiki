@@ -289,6 +289,8 @@ Instead of changing styles when the width gets smaller than 768px, we should cha
 #### which tools do we have
 1. [**viewport meta tag**](https://www.w3schools.com/Css/css_rwd_viewport.asp) - no design changes. adjust site to device view port
 2. [**Media Query**](https://www.w3schools.com/css/css_rwd_mediaqueries.asp) - change design depending on size
+3. [**Clamp**](https://youtu.be/Qhaz36TZG5Y?t=265) - 
+
 #### [viewport meta tag](https://www.w3schools.com/Css/css_rwd_viewport.asp)
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -347,6 +349,11 @@ it will cause only the 600px to be implemented
 @media (min-width: 800px) {
 }
 
+```
+#### [Clamp](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp)
+```css
+/*The font-size of this text varies depending on the base font of the page, and the size of the viewport.*/
+font-size: clamp(1rem, 2.5vw, 2rem);  /*clamp(MIN, VAL, MAX)*/
 ```
 - [here you can find the right breaking points in order to cover more devices](https://www.mydevice.io/#compare-devices)
 
